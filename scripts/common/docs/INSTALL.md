@@ -2,7 +2,7 @@
 
 [首页](../../../README.md) · [选择脚本](CATALOG.md) · [来源与许可](THIRD_PARTY.md)
 
-从[下载页](DOWNLOAD.md)构建 V25 后先查阅包内 `SAFETY.md`，只打开已保存的试验副本。V33 不提供候选包，参阅[专项验收计划](../distribution/templates/batch-expected.md)。
+从[下载页](DOWNLOAD.md)构建 V25 后先查阅包内 `SAFETY.md`，只打开已保存的试验副本。V33 不提供候选包，参阅[风险](../distribution/templates/batch-safety.md)、[专项验收计划](../distribution/templates/batch-expected.md)和[恢复说明](../distribution/templates/batch-recovery.md)。
 
 ## 运行前
 

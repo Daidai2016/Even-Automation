@@ -13,7 +13,7 @@
 
 以上四项均为单文件源码，独立真机复测状态为**待验证**。表内环境信息来自脚本头或检查逻辑。需要固定版本时同时记录源文件名与取得源码的提交。
 
-[本地候选](DOWNLOAD.md)提供两个 Illustrator 脚本和 Photoshop V25。V33 仅做静态检查，未开放打包。
+[本地候选](DOWNLOAD.md)提供两个 Illustrator 脚本和 Photoshop V25。V33 支持静态检查与隔离模拟，未开放打包。参阅[验收表](../distribution/templates/batch-preflight.md)。
 
 ## 怎么选
 

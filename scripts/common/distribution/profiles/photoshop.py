@@ -1,6 +1,7 @@
 """V25 preview only. V33 has an audit path and no archive path."""
 from pathlib import PurePosixPath
 import re
+from . import photoshop_batch
 
 SINGLE = "large-format-single"
 BATCH = "large-format-batch"
@@ -55,6 +56,7 @@ def audit_batch(item, require, inputs, template):
     template("batch-expected.md", item["templates"]["batch-expected.md"])
     data = inputs(item["sourceCommit"], {"inputs": item["reviewInputs"]})
     check_script(data[item["entry"]], BATCH, require)
+    return photoshop_batch.inspect(data[item["entry"]], require)
 
 
 def assemble(item, source, require, offline, template):

@@ -1,4 +1,4 @@
-# 本地候选包构建工具 · 1.2.0
+# 本地候选包构建工具 · 1.3.0
 
 [下载与试用](../docs/DOWNLOAD.md) · [组件清单](packages.json) · [测试](tests/test_build.py)
 
@@ -32,7 +32,7 @@ python -IB scripts/common/distribution/verify.py artboard-rename
 
 `schemaVersion` 表示清单版本，`packageFormat` 表示包内记录格式，`profile` 选择本仓已有规则。[Illustrator 规则](profiles/illustrator.py)只接收指定 JSX、说明和示例。Photoshop 版本和风险另行检查，禁止混用打包规则。
 
-工具仍可读取第一版清单。第二版将 `sourceCommit` 固定到每个组件和合集，顶层值供兼容旧清单使用。发布状态保持关闭。格式 1 复用原来的摘要规则，`PACKAGE.json` 中的 `builderVersion` 保留 1.0.0，以便重建旧包。运行中的工具版本见 `list`。格式 2 的 `builderVersion` 标记产物使用的规则。早期格式 2 条目沿用 1.1.0，新条目明确填写 `buildRules` 为 1.2.0。仅升级工具不会改变旧版 ZIP。合集另列各成员的来源提交。
+工具仍可读取第一版清单。第二版将 `sourceCommit` 固定到每个组件和合集，顶层值供兼容旧清单使用。发布状态保持关闭。格式 1 复用原来的摘要规则，`PACKAGE.json` 中的 `builderVersion` 保留 1.0.0，以便重建旧包。运行中的工具版本见 `list`。格式 2 的 `builderVersion` 标记产物使用的规则。早期格式 2 条目沿用 1.1.0，插件和 Photoshop 专项条目保留 `buildRules` 1.2.0。仅升级工具不会改变旧版 ZIP。合集另列各成员的来源提交。
 
 使用 1.2.0 规则时同时登记 `sourceVersion`、`riskLevel`、`sideEffects`、`sharedDependencies` 和 `conflicts`。这类候选只开放单项构建。`verification` 中的结构、模拟、宿主和人工验收分别留待记录，测试通过不会改写清单或授权发布。
 
@@ -43,6 +43,31 @@ python -IB scripts/common/distribution/verify.py artboard-rename
 [打包测试](tests/test_photoshop.py)覆盖禁用状态、文件范围和说明完整性。[可选模拟](tests/test_side_effects.py)在已安装 Node.js 时对固定摘要的 JSX 片段提供内存对象，模拟尺寸、写入失败、关闭、筛选与重名处理。未安装时跳过，构建工具本身不依赖 Node.js。
 
 模板中仅在解压后存在的链接，以行内代码展示完整 Markdown 链接语法。构建时去掉这一对反引号，按 LF 计算生成内容的 SHA-256，并在归档前检查链接目标。普通文件名和命令仍保留为行内代码。
+
+## 本地验收与目录
+
+在仓库根目录执行。仅在可信源码副本中运行。[验收模块](acceptance.py)只管理本地状态，不能安装或发布组件。
+
+```sh
+python -IB scripts/common/distribution/build.py preflight large-format-batch
+python -IB scripts/common/distribution/build.py status large-format-batch
+python -IB scripts/common/distribution/build.py audit large-format-batch
+python -IB scripts/common/distribution/build.py audit --record
+python -IB scripts/common/distribution/build.py catalog
+```
+
+- `preflight` 列出条件。V33 即使环境满足也继续禁止打包。
+- `status` 和 `audit` 不带 ID 检查全仓。按锁定输入重建预期 ZIP、摘要和报告，逐字节核对三件产物。未构建、缺件、损坏及来源异常分别显示。全仓审计有缺项会返回非零。受限项独立显示，不能作为有效候选。源码检查请用 `check`，它无需预先生成 ZIP。
+- 只有显式 `audit --record` 会追加已完成的结构检查记录，其他通过情况需有对应证据。受限组件仅在有专门审计规则时可登记。记录不会改动包内 `verification` 或构建报告。
+- `record <ID> <阶段> <结果> --evidence <编号>` 用于人工登记已有证据。阶段可选 `simulation`、`host`、`manualReview`、`licenseReview`，结果为 `passed`、`failed` 或 `pending`。编号使用小写字母开头、2 至 48 位的小写字母、数字和连字符。证据正文另存，避免记录客户信息和本机路径。
+- 记录追加到 `work/distribution/validations/`，按组件、版本、修订、来源提交、配方摘要及 ZIP 摘要精确匹配。没有 ZIP 的专项审计按来源和配方匹配。每阶段显示最近结论，原记录保留。修改记录会导致核对失败。它们是本地自述，不提供签名或发布授权。
+- `catalog` 生成 `work/distribution/catalog/index.json` 和 `INDEX.md`。历史修订单列，不会替换当前项。再次生成前核对已有目录内容，有人工改动时停止。目录是快照，新增记录后重新生成。
+
+[兼容基线](tests/baseline-c3.json)固定 1.2.0 时代的版本、来源、路径、文件数量及三件产物摘要。详见[回归测试](tests/test_baseline.py)和[验收测试](tests/test_acceptance.py)。
+
+## 批量脚本专项审计
+
+[静态检查](profiles/photoshop_batch.py)核对固定摘要以及检查输出、保存、关闭、批处理和异常清理的先后顺序。[专项测试](tests/test_batch.py)在具备 Node.js 时使用固定源码片段与内存对象，检查空目录、中止、保存失败、部分关闭、混合输入、清缓存和异常恢复。无 Node.js 时跳过相应模拟。真机使用前查阅[风险](templates/batch-safety.md)、[验收表](templates/batch-preflight.md)和[恢复说明](templates/batch-recovery.md)。此流程不会执行 Photoshop 或解除禁用。
 
 ## 登记与升级
 
