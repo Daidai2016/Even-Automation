@@ -1,0 +1,16 @@
+# 来源与许可记录
+
+[首页](../../../README.md) · [脚本目录](CATALOG.md)
+
+本仓尚未指定统一许可证。下表记录当前四个脚本中可以核对的署名与依赖。未标注许可的文件，转载、修改后分发或打包前请先核实授权。
+
+| 脚本 | 源码可见信息 | 外部运行条件 |
+| --- | --- | --- |
+| [画板批量重命名 V06](../../illustrator/docs/artboard-rename.md) | 文件头署名 Even Wu | Illustrator |
+| [选中西文字符 V03](../../illustrator/docs/western-text-format.md) | 未见独立许可声明 | Illustrator，调整字体时需相应字体可用 |
+| [大画面单文件输出 V25](../../photoshop/docs/large-format-single.md) | 文件头署名 Huaping Woo | Photoshop |
+| [大画面批量输出 V33](../../photoshop/docs/large-format-batch.md) | 文件头记录版本和兼容范围，未见独立许可声明 | Photoshop |
+
+四份 JSX 中未发现通过 `#include` 或 `evalFile` 加载的配套脚本。Adobe 应用、字体、配置文件、输入图像及客户工程不随示例提供。示例采用人为设定的文字与尺寸，可自行建立测试文档。
+
+新增外部代码时记录来源项目、作者、版本、修改范围、许可原文和声明位置。外部素材的展示范围也应单独核对。

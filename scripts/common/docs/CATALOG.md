@@ -1,0 +1,20 @@
+# 脚本目录
+
+[首页](../../../README.md) · [运行方法](INSTALL.md) · [更新记录](CHANGELOG.md) · [使用条件](THIRD_PARTY.md)
+
+**先了解文件影响。** 两个 Photoshop 脚本都改变输出的物理尺寸。单文件版会关闭输入文档，批量版会尝试保存并关闭所有已打开的文档。请先确认当前工作已经妥善保存。
+
+| 工具 ID 与说明 | 目标环境 | 单文件源码 | 写入范围 |
+| --- | --- | --- | --- |
+| [artboard-rename](../../illustrator/docs/artboard-rename.md) | Illustrator 2024 及以上，脚本检查主版本 | [V06 JSX](../../illustrator/jsx/artboard_rename_v06.jsx) | 当前文档的画板名称，不自动保存 |
+| [western-text-format](../../illustrator/docs/western-text-format.md) | Illustrator，未标最低版本 | [V03 JSX](../../illustrator/jsx/western_text_format_v03.jsx) | 选区，可选修改字符属性 |
+| [large-format-single](../../photoshop/docs/large-format-single.md) | Photoshop，未标最低版本 | [V25 JSX](../../photoshop/jsx/large_format_single_file_process_v25.jsx) | 源文件旁输出图像与报告，同名需确认覆盖 |
+| [large-format-batch](../../photoshop/docs/large-format-batch.md) | 脚本注明 Photoshop 2022–2026、Beta，Windows / macOS | [V33 JSX](../../photoshop/jsx/large_format_batch_output_v33.jsx) | 指定位置下生成图像与报告，重名递增编号 |
+
+以上四项均为单文件源码，独立真机复测状态为**待验证**。表内环境信息来自脚本头或检查逻辑。需要固定版本时同时记录源文件名与取得源码的提交。
+
+## 怎么选
+
+- 只要改画板面板里的名字，选 V06。只要改混排文字，选 V03。
+- 先核一张图的尺寸和报告，选 V25。两张以上同一制作比例的文件，先用 V33 做[小批量试验](../../photoshop/examples/large-format-batch/README.md)。
+- 如果需要增加像素、修复清晰度或交付可编辑的分层 TIFF，两个大画面输出脚本都不适合直接完成该任务。
