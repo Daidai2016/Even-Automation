@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "repository": "Even-Automation",
+  "entries": {
+    "artboard-rename": {
+      "risk": "medium",
+      "reason": "修改活动文档画板名称",
+      "plan": "illustrator"
+    },
+    "western-text-format": {
+      "risk": "medium",
+      "reason": "改变选区及字符属性",
+      "plan": "illustrator"
+    },
+    "large-format-single": {
+      "risk": "high",
+      "reason": "写入图像与报告并关闭文档",
+      "plan": "photoshop-single"
+    },
+    "large-format-batch": {
+      "risk": "critical",
+      "reason": "批量写入、关闭文档及清理缓存",
+      "plan": "photoshop-batch"
+    },
+    "illustrator": {
+      "risk": "inherit",
+      "reason": "取成员最高风险，检查同名和依赖冲突",
+      "plan": "collection"
+    }
+  }
+}

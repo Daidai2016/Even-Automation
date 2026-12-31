@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "repository": "Even-Automation",
+  "entries": {
+    "artboard-rename": {
+      "componentId": "artboard-rename",
+      "origin": "unverified",
+      "sourceCommit": "919da86955d22a1aa2fcbc3f269f31542a728930",
+      "recipeSHA256": "4d84e39096f47e437a2b2ca991366bb1a18aa193261b7f13645233059980426f",
+      "author": "Even Wu",
+      "license": "待核",
+      "licenseFiles": [],
+      "attribution": "脚本文件头署名 Even Wu。原文件未附单独许可，保留署名，公开前须核对分发授权及文件头联系方式。",
+      "externalResources": [
+        "Illustrator 及文档副本"
+      ],
+      "redistribution": "pending",
+      "reviewStatus": "pending"
+    },
+    "western-text-format": {
+      "componentId": "western-text-format",
+      "origin": "unverified",
+      "sourceCommit": "919da86955d22a1aa2fcbc3f269f31542a728930",
+      "recipeSHA256": "b0f61a7f5398222c73ad79a235a2e5352d16f798fb91dd2242f238a2c238c8ea",
+      "author": "待核",
+      "license": "待核",
+      "licenseFiles": [],
+      "attribution": "文件中未见独立许可声明。公开前须核对作者及分发授权。所选字体需由用户自行准备。",
+      "externalResources": [
+        "Illustrator 及字体"
+      ],
+      "redistribution": "pending",
+      "reviewStatus": "pending"
+    },
+    "large-format-single": {
+      "componentId": "large-format-single",
+      "origin": "unverified",
+      "sourceCommit": "8d6b4734bcc7b27b66c95be40f5ff2ca17faa75f",
+      "recipeSHA256": "23c6ce4734e34e9174b344174ad3983e2e0f1cb8b3547e04c48fd1bd6a99f1ef",
+      "author": "Huaping Woo",
+      "license": "待核",
+      "licenseFiles": [],
+      "attribution": "原始 V25 脚本署名 Huaping Woo，随包保留源码及署名。尚待核对授权，仅供本地测试。",
+      "externalResources": [
+        "Photoshop、输入副本与色彩配置"
+      ],
+      "redistribution": "pending",
+      "reviewStatus": "pending"
+    },
+    "large-format-batch": {
+      "componentId": "large-format-batch",
+      "origin": "unverified",
+      "sourceCommit": "8d6b4734bcc7b27b66c95be40f5ff2ca17faa75f",
+      "recipeSHA256": "9da01117945f513316eaeee41b27a13909526938aaba6f5563a57c94de108851",
+      "author": "待核",
+      "license": "待核",
+      "licenseFiles": [],
+      "attribution": "会尝试保存和关闭已打开文档、清理缓存，异常时可能无保存关闭文档。仅限静态检查，待专项验收。",
+      "externalResources": [
+        "Photoshop 及批量输入"
+      ],
+      "redistribution": "restricted",
+      "reviewStatus": "pending"
+    },
+    "illustrator": {
+      "componentId": "illustrator",
+      "origin": "mixed",
+      "sourceCommit": "919da86955d22a1aa2fcbc3f269f31542a728930",
+      "recipeSHA256": "5de0eb0a8e720d96d67fc5f405c3bef9c323ab575aebaa6d1a71fe7b6c3336bb",
+      "author": "见成员记录",
+      "license": "按成员分别核对",
+      "licenseFiles": [],
+      "attribution": "保留各成员声明",
+      "externalResources": [
+        "逐项核对成员外部资源"
+      ],
+      "redistribution": "pending",
+      "reviewStatus": "pending"
+    }
+  }
+}

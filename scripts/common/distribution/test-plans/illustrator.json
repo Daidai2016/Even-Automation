@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "profile": "illustrator",
+  "title": "画板与选区",
+  "normal": "用多画板和混排文字副本核对名称、选区及图层",
+  "failure": "无文档、空选区、取消时不得改动非目标对象",
+  "recovery": "撤销后对照原件，关闭副本不保存",
+  "staticOnly": false
+}

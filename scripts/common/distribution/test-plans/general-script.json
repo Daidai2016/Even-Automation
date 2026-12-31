@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "profile": "general-script",
+  "title": "脚本边界",
+  "normal": "核对解释器、参数、输入输出和权限",
+  "failure": "缺依赖与非法参数时应安全停止",
+  "recovery": "核对原件与部分输出，恢复测试环境",
+  "staticOnly": false
+}

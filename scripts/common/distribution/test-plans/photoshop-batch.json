@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "profile": "photoshop-batch",
+  "title": "批量处理静态审阅",
+  "normal": "只核对源码和模拟结果中的筛选、处理顺序、关闭与清缓存行为",
+  "failure": "只审查部分失败、中止及既有输出的处理路径",
+  "recovery": "只核对恢复方案与原件保护，禁止实际执行",
+  "staticOnly": true
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "repository": "Even-Automation",
+  "entries": {
+    "artboard-rename": {
+      "retain": [
+        "THIRD_PARTY.md"
+      ],
+      "scope": "脚本文件头署名 Even Wu。原文件未附单独许可，保留署名，公开前须核对分发授权及文件头联系方式。"
+    },
+    "western-text-format": {
+      "retain": [
+        "THIRD_PARTY.md"
+      ],
+      "scope": "文件中未见独立许可声明。公开前须核对作者及分发授权。所选字体需由用户自行准备。"
+    },
+    "large-format-single": {
+      "retain": [
+        "THIRD_PARTY.md"
+      ],
+      "scope": "原始 V25 脚本署名 Huaping Woo，随包保留源码及署名。尚待核对授权，仅供本地测试。"
+    },
+    "large-format-batch": {
+      "retain": [],
+      "scope": "会尝试保存和关闭已打开文档、清理缓存，异常时可能无保存关闭文档。仅限静态检查，待专项验收。"
+    },
+    "illustrator": {
+      "retain": [
+        "artboard-rename/THIRD_PARTY.md",
+        "western-text-format/THIRD_PARTY.md"
+      ],
+      "scope": "合集必须逐项核对成员来源和再分发范围"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "profile": "photoshop-single",
+  "title": "大幅面单文件",
+  "normal": "核对物理与像素尺寸、分辨率、重采样、模式、位深、配置文件、质量及关闭结果",
+  "failure": "在隔离副本模拟输出失败及重名，核对写入范围",
+  "recovery": "查验输入副本、原件、输出与报告，确认可恢复",
+  "staticOnly": false
+}

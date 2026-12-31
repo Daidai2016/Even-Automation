@@ -1,0 +1,78 @@
+{
+  "artboard-rename": {
+    "version": "06",
+    "revision": 1,
+    "source": "919da86955d22a1aa2fcbc3f269f31542a728930",
+    "count": 7,
+    "paths": "4d0003ca3b5a00f05d77a6477fb6b46ae1e23d3057abc7c79877c455edab148c",
+    "artifacts": {
+      "Even-Automation-artboard-rename-v06-r1-preview.zip": "fa6fb058fe4b170dcd3d9007a5f784ee0d92b2ef5b4fa110712386270d4f3d52",
+      "Even-Automation-artboard-rename-v06-r1-preview.sha256": "b3b0b70c46e1d38fb3457fc1c34cfd50f6c0038bf9d9e3025e4da47152c6a795",
+      "Even-Automation-artboard-rename-v06-r1-preview.json": "e08c40e89dfcab658e4f2b15c9208aa21dddabf679915dfab46146021fdfe6b9"
+    },
+    "delivery": {
+      "DELIVERY.json": "5e96c77826a4f1417c65928d44ebb789e30b798c9d3aded251f0e4b6f96dacc1",
+      "Even-Automation-artboard-rename-v06-r1-preview.sha256": "b3b0b70c46e1d38fb3457fc1c34cfd50f6c0038bf9d9e3025e4da47152c6a795",
+      "Even-Automation-artboard-rename-v06-r1-preview.zip": "fa6fb058fe4b170dcd3d9007a5f784ee0d92b2ef5b4fa110712386270d4f3d52",
+      "README.md": "c8fd0d54bbf5d06a1e0461109bb2874cbbdaccd8f4407ec97179295a2b26364b",
+      "verify_delivery.py": "ba467c463ede15ab4915db70d27bfd15f22f815730440c3cfedae5cddb9311fc"
+    }
+  },
+  "western-text-format": {
+    "version": "03",
+    "revision": 1,
+    "source": "919da86955d22a1aa2fcbc3f269f31542a728930",
+    "count": 7,
+    "paths": "7ebbd467857e7de73196fedcda617e4d3a13845f9f6ca345c0ba315bbe32e6cb",
+    "artifacts": {
+      "Even-Automation-western-text-format-v03-r1-preview.zip": "e721b8ae0f2d75ed9fb9da7708837fb2108ef621aae174aea7b15f3491088989",
+      "Even-Automation-western-text-format-v03-r1-preview.sha256": "33fd3a567362c7efab8c8eb3ec7cfc4c8e745854707a1caffa89d2676e124523",
+      "Even-Automation-western-text-format-v03-r1-preview.json": "61b9a48d2c04492a03e0b451e5797cdf902532a6fd7a043b2043f545fe39f4d7"
+    },
+    "delivery": {
+      "DELIVERY.json": "57945d6f7a73e10bb942d72925011fcc8715d83d4806a5d5e053e6d92b4a4d42",
+      "Even-Automation-western-text-format-v03-r1-preview.sha256": "33fd3a567362c7efab8c8eb3ec7cfc4c8e745854707a1caffa89d2676e124523",
+      "Even-Automation-western-text-format-v03-r1-preview.zip": "e721b8ae0f2d75ed9fb9da7708837fb2108ef621aae174aea7b15f3491088989",
+      "README.md": "6bf15dd0e3563106ab3d7c0a3b0a718aa16dc9e035ea4322a03596f5564003be",
+      "verify_delivery.py": "ba467c463ede15ab4915db70d27bfd15f22f815730440c3cfedae5cddb9311fc"
+    }
+  },
+  "large-format-single": {
+    "version": "25",
+    "revision": 1,
+    "source": "8d6b4734bcc7b27b66c95be40f5ff2ca17faa75f",
+    "count": 9,
+    "paths": "6693499fcc8748ee3f61510b71ef314b7a586d4b043d551552cffa7239b15fd6",
+    "artifacts": {
+      "Even-Automation-large-format-single-v25-r1-preview.zip": "fcb0562434ffe77cd16ffc8e8c5b47396b76bab3592362d730bef7cf89d7b14a",
+      "Even-Automation-large-format-single-v25-r1-preview.sha256": "ddae7434a1cfab56f903f863d8243d3365958ad893522f21fa1dd81a0986c0e2",
+      "Even-Automation-large-format-single-v25-r1-preview.json": "92440cbebb35b18a7eb32001423aa0b30d1d80933479dcbebdb0d9f92ab5a3b1"
+    },
+    "delivery": {
+      "DELIVERY.json": "749a32ea9d115e077b364ab65717b18daa375129d7d298c2fd9514cd7ffabced",
+      "Even-Automation-large-format-single-v25-r1-preview.sha256": "ddae7434a1cfab56f903f863d8243d3365958ad893522f21fa1dd81a0986c0e2",
+      "Even-Automation-large-format-single-v25-r1-preview.zip": "fcb0562434ffe77cd16ffc8e8c5b47396b76bab3592362d730bef7cf89d7b14a",
+      "README.md": "c5de105f447a415993b0cba3e0cff2f5a191eaf423411eacd8640ba46caf1509",
+      "verify_delivery.py": "ba467c463ede15ab4915db70d27bfd15f22f815730440c3cfedae5cddb9311fc"
+    }
+  },
+  "illustrator": {
+    "version": "0.1.0",
+    "revision": 1,
+    "source": "919da86955d22a1aa2fcbc3f269f31542a728930",
+    "count": 15,
+    "paths": "5d4b7798fae34d93b2d45dd1d782857840d6ffb760b2340eae3ae2de03c2d32c",
+    "artifacts": {
+      "Even-Automation-illustrator-v0.1.0-r1-preview.zip": "060dc6cf80172b4d82fac52d4e7a42de855eb8433d73089a5a46b865728982cc",
+      "Even-Automation-illustrator-v0.1.0-r1-preview.sha256": "e1117e79a8c0896fa4156f41c86303c4b64e86335fdc1b61b1aedc4cf878741c",
+      "Even-Automation-illustrator-v0.1.0-r1-preview.json": "1a3fabd472494ef7f1b6ad019fb544ee5ece2cb6dcecd8707cf9375ab4003a0d"
+    },
+    "delivery": {
+      "DELIVERY.json": "f5322d42d449fd8dcc84d0fea9ca17581a840ebb05f1f1810a1e05988e515234",
+      "Even-Automation-illustrator-v0.1.0-r1-preview.sha256": "e1117e79a8c0896fa4156f41c86303c4b64e86335fdc1b61b1aedc4cf878741c",
+      "Even-Automation-illustrator-v0.1.0-r1-preview.zip": "060dc6cf80172b4d82fac52d4e7a42de855eb8433d73089a5a46b865728982cc",
+      "README.md": "7cc93189edf2b059ea66f96dc0df03e84deb84f62d10ac3d65115d7d8261593c",
+      "verify_delivery.py": "ba467c463ede15ab4915db70d27bfd15f22f815730440c3cfedae5cddb9311fc"
+    }
+  }
+}

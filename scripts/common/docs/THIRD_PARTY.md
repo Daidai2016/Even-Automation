@@ -2,6 +2,8 @@
 
 [首页](../../../README.md) · [脚本目录](CATALOG.md)
 
+另见[组件来源清单](../distribution/provenance/components.json)、[依赖记录](../distribution/provenance/dependencies.json)与[必须保留的声明](../distribution/provenance/notices.json)。`license-check` 检查登记缺项，实际许可范围仍须人工核实。
+
 [授权验收记录](../distribution/REHEARSAL.md)需分别核对原始来源、许可范围和再分发权。证据仅留在本地，不能随候选包流转。校验通过不授予再分发权。
 
 本仓尚未指定统一许可证。下表记录当前四个脚本中可以核对的署名与依赖。未标注许可的文件，转载、修改后分发或打包前请先核实授权。

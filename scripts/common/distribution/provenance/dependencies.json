@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "repository": "Even-Automation",
+  "entries": {
+    "artboard-rename": {
+      "runtime": [
+        "Illustrator"
+      ],
+      "required": [
+        "Illustrator 2024 或更高版本"
+      ],
+      "optional": [],
+      "members": [],
+      "shared": []
+    },
+    "western-text-format": {
+      "runtime": [
+        "Illustrator"
+      ],
+      "required": [
+        "Illustrator，最低版本待验证"
+      ],
+      "optional": [],
+      "members": [],
+      "shared": []
+    },
+    "large-format-single": {
+      "runtime": [
+        "Photoshop"
+      ],
+      "required": [
+        "Photoshop"
+      ],
+      "optional": [],
+      "members": [],
+      "shared": []
+    },
+    "large-format-batch": {
+      "runtime": [
+        "Photoshop"
+      ],
+      "required": [
+        "Photoshop"
+      ],
+      "optional": [],
+      "members": [],
+      "shared": []
+    },
+    "illustrator": {
+      "runtime": [],
+      "required": [],
+      "optional": [],
+      "members": [
+        "artboard-rename",
+        "western-text-format"
+      ],
+      "shared": []
+    }
+  }
+}

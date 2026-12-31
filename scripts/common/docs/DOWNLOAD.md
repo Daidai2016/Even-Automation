@@ -2,6 +2,8 @@
 
 [首页](../../../README.md) · [脚本目录](CATALOG.md) · [运行指南](INSTALL.md) · [构建与校验](../distribution/README.md)
 
+已有完整预演目录时，请用[独立交付校验器](../distribution/GOVERNANCE.md)核对五个文件。工具和清单摘要须另从可信来源取得。
+
 如需在隔离环境核验候选，参阅[本地交付预演](../distribution/REHEARSAL.md)。`prepare` 生成带校验器与说明的本地副本。当前没有对外发布的分发包。
 
 ## Illustrator
@@ -15,7 +17,7 @@
 
 ## 构建单项
 
-构建工具 1.4.0 仍可复建原有三个候选与合集，保留原始版本、修订号和校验值。每项的来源提交和运行条件见[组件清单](../distribution/packages.json)。
+构建工具 1.5.0 仍可复建原有三个候选与合集，保留原始版本、修订号和校验值。每项的来源提交和运行条件见[组件清单](../distribution/packages.json)。
 
 在仓库根目录使用 Python 3.10 或更高版本。将最后的 ID 换成另一项可构建并验证另一份候选包。
 
