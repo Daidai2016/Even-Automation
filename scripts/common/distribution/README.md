@@ -1,4 +1,4 @@
-# 本地候选包构建工具 · 1.1.0
+# 本地候选包构建工具 · 1.2.0
 
 [下载与试用](../docs/DOWNLOAD.md) · [组件清单](packages.json) · [测试](tests/test_build.py)
 
@@ -30,9 +30,19 @@ python -IB scripts/common/distribution/verify.py artboard-rename
 
 ## 版本与兼容
 
-`schemaVersion` 表示清单版本，`packageFormat` 表示包内记录格式，`profile` 选择本仓已有规则。[Illustrator 规则](profiles/illustrator.py)只接收指定 JSX、说明和示例。Photoshop 仍登记为暂缓，不能切换为 Illustrator 规则来构建。
+`schemaVersion` 表示清单版本，`packageFormat` 表示包内记录格式，`profile` 选择本仓已有规则。[Illustrator 规则](profiles/illustrator.py)只接收指定 JSX、说明和示例。Photoshop 版本和风险另行检查，禁止混用打包规则。
 
-工具仍可读取第一版清单。第二版将 `sourceCommit` 固定到每个组件和合集，顶层值供兼容旧清单使用。发布状态保持关闭。格式 1 复用原来的摘要规则，`PACKAGE.json` 中的 `builderVersion` 保留 1.0.0，以便重建旧包。运行中的工具版本见 `list`。格式 2 记录本次使用的构建器版本、组件来源、运行依赖、权限、许可及验收状态，合集另列成员各自的来源提交。
+工具仍可读取第一版清单。第二版将 `sourceCommit` 固定到每个组件和合集，顶层值供兼容旧清单使用。发布状态保持关闭。格式 1 复用原来的摘要规则，`PACKAGE.json` 中的 `builderVersion` 保留 1.0.0，以便重建旧包。运行中的工具版本见 `list`。格式 2 的 `builderVersion` 标记产物使用的规则。早期格式 2 条目沿用 1.1.0，新条目明确填写 `buildRules` 为 1.2.0。仅升级工具不会改变旧版 ZIP。合集另列各成员的来源提交。
+
+使用 1.2.0 规则时同时登记 `sourceVersion`、`riskLevel`、`sideEffects`、`sharedDependencies` 和 `conflicts`。这类候选只开放单项构建。`verification` 中的结构、模拟、宿主和人工验收分别留待记录，测试通过不会改写清单或授权发布。
+
+## Photoshop 独立检查
+
+[Photoshop 规则](profiles/photoshop.py)只开放 V25。`build large-format-single` 生成原始 JSX、练习、安全说明与预期结果。V25 会关闭输入文档且不回存。`check` 对 V33 的 `reviewInputs` 做来源、摘要及操作影响静态检查，核对[专项验收计划](templates/batch-expected.md)，不会执行或打包 V33。完整离线检查还需保留批量脚本及其文档和示例。
+
+[打包测试](tests/test_photoshop.py)覆盖禁用状态、文件范围和说明完整性。[可选模拟](tests/test_side_effects.py)在已安装 Node.js 时对固定摘要的 JSX 片段提供内存对象，模拟尺寸、写入失败、关闭、筛选与重名处理。未安装时跳过，构建工具本身不依赖 Node.js。
+
+模板中仅在解压后存在的链接，以行内代码展示完整 Markdown 链接语法。构建时去掉这一对反引号，按 LF 计算生成内容的 SHA-256，并在归档前检查链接目标。普通文件名和命令仍保留为行内代码。
 
 ## 登记与升级
 
@@ -43,7 +53,7 @@ python -IB scripts/common/distribution/verify.py artboard-rename
 5. 在可信的完整源码副本中运行下方命令。[兼容性测试](tests/test_compatibility.py)使用升级前记录的候选包摘要。新增组件应增加对应的正反例，既有基准不得随意重算。
 
 ```sh
-python -IB -m unittest discover -s scripts/common/distribution/tests
+python -X utf8 -IB -m unittest discover -s scripts/common/distribution/tests
 ```
 
 摘要不匹配时先核对源码提交、模板与换行。新格式的包用新版本或修订号保存，勿覆盖历史产物。

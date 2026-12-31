@@ -13,7 +13,7 @@
 
 ## 构建单项
 
-构建工具 1.1.0 仍可复建原有两个候选与合集，保留原始版本、修订号和校验值。每项的来源提交和运行条件见[组件清单](../distribution/packages.json)。
+构建工具 1.2.0 仍可复建原有两个候选与合集，保留原始版本、修订号和校验值。每项的来源提交和运行条件见[组件清单](../distribution/packages.json)。
 
 在仓库根目录使用 Python 3.10 或更高版本。将最后的 ID 换成另一项可构建并验证另一份候选包。
 
@@ -26,6 +26,15 @@ python -IB scripts/common/distribution/verify.py artboard-rename
 
 ## Photoshop
 
-**运行前先处理所有未保存的工作。** [单文件输出 V25](../../photoshop/docs/large-format-single.md)成功后关闭输入文档且不回存，[批量输出 V33](../../photoshop/docs/large-format-batch.md)会尝试保存并关闭所有已打开的文档。本轮只保留源码与说明，暂不开启打包。
+**运行前先处理所有未保存的工作。** [单文件输出 V25](../../photoshop/docs/large-format-single.md)成功后关闭输入文档且不回存，[批量输出 V33](../../photoshop/docs/large-format-batch.md)会尝试保存并关闭所有已打开的文档。V33 还会清理缓存，异常时可能无保存关闭文档。它只提供[专项验收计划](../distribution/templates/batch-expected.md)与静态检查，不能打包。
+
+V25 可在仓库根目录构建本地候选。脚本保留原版，使用独立测试副本。
+
+```sh
+python -IB scripts/common/distribution/build.py build large-format-single
+python -IB scripts/common/distribution/verify.py large-format-single
+```
+
+在 `work/distribution/packages/` 解压对应 ZIP，先读 `SAFETY.md`，再参照 `EXAMPLE.md` 和 `EXPECTED_RESULTS.md` 检查尺寸、颜色、输出及关闭行为。
 
 所有候选包均待真机复测与[来源授权核对](THIRD_PARTY.md)，请勿对外转发。

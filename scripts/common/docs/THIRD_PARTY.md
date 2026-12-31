@@ -11,6 +11,8 @@
 | [大画面单文件输出 V25](../../photoshop/docs/large-format-single.md) | 文件头署名 Huaping Woo | Photoshop |
 | [大画面批量输出 V33](../../photoshop/docs/large-format-batch.md) | 文件头记录版本和兼容范围，未见独立许可声明 | Photoshop |
 
+V25 本地候选保留原始 JSX 及署名，暂未核准对外转发。批量 V33 只核对来源和脚本行为，不装入候选包。
+
 四份 JSX 中未发现通过 `#include` 或 `evalFile` 加载的配套脚本。Adobe 应用、字体、配置文件、输入图像及客户工程不随示例提供。示例采用人为设定的文字与尺寸，可自行建立测试文档。
 
 新增外部代码时记录来源项目、作者、版本、修改范围、许可原文和声明位置。外部素材的展示范围也应单独核对。

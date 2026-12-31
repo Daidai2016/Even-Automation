@@ -42,6 +42,9 @@ def execute(args, commit, entries):
     if action == "check":
         for key, item in entries.items():
             if item.get("hold"):
+                if key == kit.profiles.photoshop.BATCH and "buildRules" in item:
+                    kit.profiles.photoshop.audit_batch(item, kit.require, kit.inputs, kit.template)
+                    print("静态检查通过，未执行或打包", key)
                 print("暂缓", key, item["hold"])
                 continue
             folder, payload, files = kit.archive(commit, entries, key)

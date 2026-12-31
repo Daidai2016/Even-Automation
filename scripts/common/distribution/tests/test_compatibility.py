@@ -33,6 +33,16 @@ class Compatibility(unittest.TestCase):
                 archive = kit.archive(self.commit, self.entries, name)
                 self.assertEqual(kit.sha(archive[1]), digest)
 
+    def test_cli_upgrade_does_not_rewrite_existing_archives(self):
+        with patch.object(kit, "VERSION", "9.9.9"):
+            for key, digest in {
+                "artboard-rename": "fa6fb058fe4b170dcd3d9007a5f784ee0d92b2ef5b4fa110712386270d4f3d52",
+                "western-text-format": "e721b8ae0f2d75ed9fb9da7708837fb2108ef621aae174aea7b15f3491088989",
+                "illustrator": "060dc6cf80172b4d82fac52d4e7a42de855eb8433d73089a5a46b865728982cc"
+            }.items():
+                with self.subTest(key=key):
+                    self.assertEqual(kit.sha(kit.archive(self.commit, self.entries, key)[1]), digest)
+
     def test_read_v1_without_new_fields(self):
         config = {"repository": kit.REPOSITORY, "sourceCommit": self.commit,
                   "schemaVersion": 1, "packages": [], "bundles": []}

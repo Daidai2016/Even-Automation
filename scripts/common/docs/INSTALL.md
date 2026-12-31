@@ -2,6 +2,8 @@
 
 [首页](../../../README.md) · [选择脚本](CATALOG.md) · [来源与许可](THIRD_PARTY.md)
 
+从[下载页](DOWNLOAD.md)构建 V25 后先查阅包内 `SAFETY.md`，只打开已保存的试验副本。V33 不提供候选包，参阅[专项验收计划](../distribution/templates/batch-expected.md)。
+
 ## 运行前
 
 1. 在目录选中工具，先读说明里的文件影响与适用环境。下载原始 `.jsx` 文件，或从源码压缩包取出该文件。确认扩展名没有变成 `.txt` 或 `.html`。
