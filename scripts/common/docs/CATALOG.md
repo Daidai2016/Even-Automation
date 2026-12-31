@@ -1,6 +1,6 @@
 # 脚本目录
 
-[首页](../../../README.md) · [运行方法](INSTALL.md) · [更新记录](CHANGELOG.md) · [使用条件](THIRD_PARTY.md)
+[首页](../../../README.md) · [下载与本地试用](DOWNLOAD.md) · [运行方法](INSTALL.md) · [更新记录](CHANGELOG.md) · [使用条件](THIRD_PARTY.md)
 
 **先了解文件影响。** 两个 Photoshop 脚本都改变输出的物理尺寸。单文件版会关闭输入文档，批量版会尝试保存并关闭所有已打开的文档。请先确认当前工作已经妥善保存。
 

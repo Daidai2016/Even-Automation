@@ -2,7 +2,7 @@
 
 用于 Illustrator 排版和 Photoshop 大画面输出的四个单文件 JSX 脚本。选一项任务，先看它会改动哪些内容，再用副本试跑。
 
-**[脚本目录](scripts/common/docs/CATALOG.md) · [如何运行 JSX](scripts/common/docs/INSTALL.md) · [更新记录](scripts/common/docs/CHANGELOG.md)**
+**[下载与本地试用](scripts/common/docs/DOWNLOAD.md) · [脚本目录](scripts/common/docs/CATALOG.md) · [如何运行 JSX](scripts/common/docs/INSTALL.md) · [更新记录](scripts/common/docs/CHANGELOG.md)**
 
 ## Illustrator · 排版
 

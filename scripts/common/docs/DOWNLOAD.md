@@ -1,0 +1,29 @@
+# 脚本下载与本地试用
+
+[首页](../../../README.md) · [脚本目录](CATALOG.md) · [运行指南](INSTALL.md) · [构建与校验](../distribution/README.md)
+
+## Illustrator
+
+只运行脚本时，从源码页面保存原始 JSX 即可。需要离线说明和练习样例时，可在完整仓库中构建候选 ZIP。两个脚本都保留原来的文件名及版本，尚未发布预构建 ZIP。
+
+| 使用说明 | 查看源码 | 取得源码快照中的原文件 | 本地构建 ID |
+| --- | --- | --- | --- |
+| [画板批量重命名 V06](../../illustrator/docs/artboard-rename.md) | [JSX](../../illustrator/jsx/artboard_rename_v06.jsx) | [V06 原文件](https://github.com/Daidai2016/Even-Automation/raw/919da86955d22a1aa2fcbc3f269f31542a728930/scripts/illustrator/jsx/artboard_rename_v06.jsx) | `artboard-rename` |
+| [选中西文字符 V03](../../illustrator/docs/western-text-format.md) | [JSX](../../illustrator/jsx/western_text_format_v03.jsx) | [V03 原文件](https://github.com/Daidai2016/Even-Automation/raw/919da86955d22a1aa2fcbc3f269f31542a728930/scripts/illustrator/jsx/western_text_format_v03.jsx) | `western-text-format` |
+
+## 构建单项
+
+在仓库根目录使用 Python 3.10 或更高版本。将最后的 ID 换成另一项可构建并验证另一份候选包。
+
+```sh
+python -IB scripts/common/distribution/build.py build artboard-rename
+python -IB scripts/common/distribution/verify.py artboard-rename
+```
+
+在 `work/distribution/packages/` 中找到对应 ZIP。解压后先读 `README.md`，照 `EXAMPLE.md` 建一个可丢弃的副本，在 Illustrator 内选择对应 JSX 运行。使用 `build.py bundle illustrator` 可以生成两个试点的本地合集。
+
+## Photoshop
+
+**运行前先处理所有未保存的工作。** [单文件输出 V25](../../photoshop/docs/large-format-single.md)成功后关闭输入文档且不回存，[批量输出 V33](../../photoshop/docs/large-format-batch.md)会尝试保存并关闭所有已打开的文档。本轮只保留源码与说明，暂不开启打包。
+
+所有候选包均待真机复测与[来源授权核对](THIRD_PARTY.md)，请勿对外转发。
