@@ -1,0 +1,42 @@
+{
+  "id": "artboard-rename",
+  "name": "画板批量重命名",
+  "type": "jsx",
+  "version": "06",
+  "entry": "scripts/illustrator/jsx/artboard_rename_v06.jsx",
+  "documentation": "scripts/illustrator/docs/artboard-rename.md",
+  "example": "scripts/illustrator/examples/artboard-rename/README.md",
+  "dependencies": [
+    "Illustrator 2024 或更高版本"
+  ],
+  "hold": "",
+  "notice": "脚本文件头署名 Even Wu。原文件未附单独许可，保留署名，公开前须核对分发授权及文件头联系方式。",
+  "status": "preview",
+  "licenseStatus": "pending",
+  "publish": false,
+  "revision": 1,
+  "inputs": {
+    "scripts/illustrator/docs/artboard-rename.md": "e1e6ae5f42c6f54db7ed87ec186854647c5f0dda8af4466c90076c3622d3b473",
+    "scripts/illustrator/jsx/artboard_rename_v06.jsx": "a82e2ba435bf4bf7dc2c44500de483b73127c8bc2802de2454c61a24cb455fca",
+    "scripts/illustrator/examples/artboard-rename/README.md": "e1f73b0f6def21a7cbe3b75133c49ea60ceea63a820114ff2e6e28bce0d46674"
+  },
+  "changes": "首次组装单文件脚本候选包，附离线说明和可重建样例。保留脚本原名、版本与内容。",
+  "sourceCommit": "919da86955d22a1aa2fcbc3f269f31542a728930",
+  "packageFormat": 1,
+  "profile": "illustrator",
+  "runtime": [
+    "Illustrator"
+  ],
+  "requiredDependencies": [
+    "Illustrator 2024 或更高版本"
+  ],
+  "optionalDependencies": [],
+  "permissions": [
+    "修改活动文档画板名"
+  ],
+  "licenseFiles": [],
+  "verification": {
+    "host": "pending",
+    "review": "pending"
+  }
+}

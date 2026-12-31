@@ -1,0 +1,42 @@
+{
+  "id": "western-text-format",
+  "name": "选中西文字符",
+  "type": "jsx",
+  "version": "03",
+  "entry": "scripts/illustrator/jsx/western_text_format_v03.jsx",
+  "documentation": "scripts/illustrator/docs/western-text-format.md",
+  "example": "scripts/illustrator/examples/western-text-format/README.md",
+  "dependencies": [
+    "Illustrator，最低版本待验证"
+  ],
+  "hold": "",
+  "notice": "文件中未见独立许可声明。公开前须核对作者及分发授权。所选字体需由用户自行准备。",
+  "status": "preview",
+  "licenseStatus": "pending",
+  "publish": false,
+  "revision": 1,
+  "inputs": {
+    "scripts/illustrator/docs/western-text-format.md": "dccc8bcf289e18bccaffc19142692a8557c631b2f757a424924dba92132ec866",
+    "scripts/illustrator/jsx/western_text_format_v03.jsx": "0500bcef81d8dfc7cf5da75da3c67146960e95341d9939e631a7d13e55008669",
+    "scripts/illustrator/examples/western-text-format/README.md": "9e2fbea63df8db7f8abae2fc0fe8ccf5555e3914497c0574690e6339a7238777"
+  },
+  "changes": "首次组装单文件脚本候选包，附离线说明和可重建样例。保留脚本原名、版本与内容。",
+  "sourceCommit": "919da86955d22a1aa2fcbc3f269f31542a728930",
+  "packageFormat": 1,
+  "profile": "illustrator",
+  "runtime": [
+    "Illustrator"
+  ],
+  "requiredDependencies": [
+    "Illustrator，最低版本待验证"
+  ],
+  "optionalDependencies": [],
+  "permissions": [
+    "改变选区，按需修改字符属性"
+  ],
+  "licenseFiles": [],
+  "verification": {
+    "host": "pending",
+    "review": "pending"
+  }
+}

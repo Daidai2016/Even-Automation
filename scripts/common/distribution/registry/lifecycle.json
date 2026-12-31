@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "repository": "Even-Automation",
+  "entries": {
+    "artboard-rename": {
+      "scope": "managed-source",
+      "state": "candidate",
+      "kind": "illustrator",
+      "related": []
+    },
+    "western-text-format": {
+      "scope": "managed-source",
+      "state": "candidate",
+      "kind": "illustrator",
+      "related": []
+    },
+    "large-format-single": {
+      "scope": "managed-source",
+      "state": "candidate",
+      "kind": "photoshop-single",
+      "related": []
+    },
+    "large-format-batch": {
+      "scope": "managed-source",
+      "state": "developing",
+      "kind": "photoshop-batch",
+      "related": []
+    },
+    "illustrator": {
+      "scope": "collection",
+      "state": "candidate",
+      "kind": "collection",
+      "related": []
+    }
+  }
+}

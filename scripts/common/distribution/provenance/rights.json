@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "repository": "Even-Automation",
+  "entries": {
+    "artboard-rename": {
+      "origin": "unverified",
+      "sourceCommit": "919da86955d22a1aa2fcbc3f269f31542a728930",
+      "recipeSHA256": "4d84e39096f47e437a2b2ca991366bb1a18aa193261b7f13645233059980426f",
+      "scope": "V06 脚本与配套文档",
+      "reviewFocus": "核实 Even Wu 署名对应的权利主体、修改及再分发依据",
+      "reviewRef": "r1",
+      "uses": {
+        "code": "pending",
+        "documentation": "pending",
+        "commercialUse": "pending",
+        "sourceRedistribution": "pending",
+        "modifiedRedistribution": "pending",
+        "packageRedistribution": "pending"
+      }
+    },
+    "western-text-format": {
+      "origin": "unverified",
+      "sourceCommit": "919da86955d22a1aa2fcbc3f269f31542a728930",
+      "recipeSHA256": "b0f61a7f5398222c73ad79a235a2e5352d16f798fb91dd2242f238a2c238c8ea",
+      "scope": "V03 脚本与配套文档",
+      "reviewFocus": "核实原作者、字体使用边界及修改分发依据",
+      "reviewRef": "r1",
+      "uses": {
+        "code": "pending",
+        "documentation": "pending",
+        "commercialUse": "pending",
+        "sourceRedistribution": "pending",
+        "modifiedRedistribution": "pending",
+        "packageRedistribution": "pending"
+      }
+    },
+    "large-format-single": {
+      "origin": "unverified",
+      "sourceCommit": "8d6b4734bcc7b27b66c95be40f5ff2ca17faa75f",
+      "recipeSHA256": "23c6ce4734e34e9174b344174ad3983e2e0f1cb8b3547e04c48fd1bd6a99f1ef",
+      "scope": "V25 脚本与配套文档",
+      "reviewFocus": "核实 Huaping Woo 署名及图像、字体和配置文件的使用范围",
+      "reviewRef": "r1",
+      "uses": {
+        "code": "pending",
+        "documentation": "pending",
+        "commercialUse": "pending",
+        "sourceRedistribution": "pending",
+        "modifiedRedistribution": "pending",
+        "packageRedistribution": "pending"
+      }
+    },
+    "large-format-batch": {
+      "origin": "unverified",
+      "sourceCommit": "8d6b4734bcc7b27b66c95be40f5ff2ca17faa75f",
+      "recipeSHA256": "9da01117945f513316eaeee41b27a13909526938aaba6f5563a57c94de108851",
+      "scope": "V33 静态审查材料",
+      "reviewFocus": "核实批处理脚本作者及依赖许可，维持暂缓，仅静态审查",
+      "reviewRef": "r1",
+      "uses": {
+        "code": "pending",
+        "documentation": "pending",
+        "commercialUse": "pending",
+        "sourceRedistribution": "pending",
+        "modifiedRedistribution": "pending",
+        "packageRedistribution": "pending"
+      }
+    },
+    "illustrator": {
+      "origin": "mixed",
+      "sourceCommit": "919da86955d22a1aa2fcbc3f269f31542a728930",
+      "recipeSHA256": "5de0eb0a8e720d96d67fc5f405c3bef9c323ab575aebaa6d1a71fe7b6c3336bb",
+      "scope": "合集说明和两个 Illustrator 成员",
+      "reviewFocus": "分别核对 V06、V03 与合集文档的来源和组合授权",
+      "reviewRef": "r1",
+      "uses": {
+        "code": "pending",
+        "documentation": "pending",
+        "commercialUse": "pending",
+        "sourceRedistribution": "pending",
+        "modifiedRedistribution": "pending",
+        "packageRedistribution": "pending"
+      }
+    }
+  }
+}

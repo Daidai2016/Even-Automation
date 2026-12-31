@@ -1,0 +1,13 @@
+{
+  "id": "illustrator",
+  "version": "0.1.0",
+  "revision": 1,
+  "members": [
+    "artboard-rename",
+    "western-text-format"
+  ],
+  "publish": false,
+  "sourceCommit": "919da86955d22a1aa2fcbc3f269f31542a728930",
+  "profile": "collection",
+  "packageFormat": 1
+}

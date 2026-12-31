@@ -1,0 +1,61 @@
+{
+  "id": "large-format-single",
+  "name": "大画面单文件输出",
+  "type": "jsx",
+  "version": "25",
+  "entry": "scripts/photoshop/jsx/large_format_single_file_process_v25.jsx",
+  "documentation": "scripts/photoshop/docs/large-format-single.md",
+  "example": "scripts/photoshop/examples/large-format-single/README.md",
+  "dependencies": [
+    "Photoshop"
+  ],
+  "hold": "",
+  "status": "preview",
+  "licenseStatus": "pending",
+  "publish": false,
+  "sourceCommit": "8d6b4734bcc7b27b66c95be40f5ff2ca17faa75f",
+  "packageFormat": 2,
+  "profile": "photoshop",
+  "runtime": [
+    "Photoshop"
+  ],
+  "requiredDependencies": [
+    "Photoshop"
+  ],
+  "optionalDependencies": [],
+  "permissions": [
+    "写入图像和报告、关闭输入文档"
+  ],
+  "licenseFiles": [],
+  "verification": {
+    "structure": "pending",
+    "simulation": "pending",
+    "host": "pending",
+    "review": "pending"
+  },
+  "buildRules": "1.2.0",
+  "sourceVersion": "25",
+  "riskLevel": "high",
+  "sideEffects": [
+    "调整当前文档分辨率",
+    "写入或覆盖图像与报告",
+    "成功后关闭输入且不回存"
+  ],
+  "sharedDependencies": [],
+  "conflicts": [
+    "未保存编辑",
+    "同名图像或报告"
+  ],
+  "inputs": {
+    "scripts/photoshop/jsx/large_format_single_file_process_v25.jsx": "f844b1fe2d963c6a1ec52dff33a562fd22d277e7ac1eb4863fc021a9c2159ddf",
+    "scripts/photoshop/docs/large-format-single.md": "c689d9fd93b4acc42740121643b0631cac36bf59d423143ae356d5b5e09b44bc",
+    "scripts/photoshop/examples/large-format-single/README.md": "493163ec2f286035894386dead6c594569b178ed2b4c9350b0acbaab53b68d2e"
+  },
+  "templates": {
+    "photoshop-safety.md": "f7e253bad68d375681cb06e6b5f05116e49ec58031e23b9f12003d3c5bed5c32",
+    "single-expected.md": "afda37b46bb22670eab43f1155e545d9e0219be48c35e911eaa703808ee83c10"
+  },
+  "revision": 1,
+  "notice": "原始 V25 脚本署名 Huaping Woo，随包保留源码及署名。尚待核对授权，仅供本地测试。",
+  "changes": "首次组装单文件 V25 本地候选，附运行风险、可复现样例和验收记录。"
+}

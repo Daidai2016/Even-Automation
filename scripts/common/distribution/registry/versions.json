@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "repository": "Even-Automation",
+  "entries": {
+    "artboard-rename": {
+      "candidate": "v06-r1",
+      "stable": null,
+      "rollback": null,
+      "history": {
+        "v06-r1": {
+          "sourceCommit": "919da86955d22a1aa2fcbc3f269f31542a728930",
+          "recipeSHA256": "4d84e39096f47e437a2b2ca991366bb1a18aa193261b7f13645233059980426f",
+          "templateCommit": "ef4a2a8f1c3f1e3dc151461dd42fc2469c37c37b",
+          "members": {},
+          "artifacts": {
+            "Even-Automation-artboard-rename-v06-r1-preview.zip": "fa6fb058fe4b170dcd3d9007a5f784ee0d92b2ef5b4fa110712386270d4f3d52",
+            "Even-Automation-artboard-rename-v06-r1-preview.sha256": "b3b0b70c46e1d38fb3457fc1c34cfd50f6c0038bf9d9e3025e4da47152c6a795",
+            "Even-Automation-artboard-rename-v06-r1-preview.json": "e08c40e89dfcab658e4f2b15c9208aa21dddabf679915dfab46146021fdfe6b9"
+          }
+        }
+      }
+    },
+    "western-text-format": {
+      "candidate": "v03-r1",
+      "stable": null,
+      "rollback": null,
+      "history": {
+        "v03-r1": {
+          "sourceCommit": "919da86955d22a1aa2fcbc3f269f31542a728930",
+          "recipeSHA256": "b0f61a7f5398222c73ad79a235a2e5352d16f798fb91dd2242f238a2c238c8ea",
+          "templateCommit": "ef4a2a8f1c3f1e3dc151461dd42fc2469c37c37b",
+          "members": {},
+          "artifacts": {
+            "Even-Automation-western-text-format-v03-r1-preview.zip": "e721b8ae0f2d75ed9fb9da7708837fb2108ef621aae174aea7b15f3491088989",
+            "Even-Automation-western-text-format-v03-r1-preview.sha256": "33fd3a567362c7efab8c8eb3ec7cfc4c8e745854707a1caffa89d2676e124523",
+            "Even-Automation-western-text-format-v03-r1-preview.json": "61b9a48d2c04492a03e0b451e5797cdf902532a6fd7a043b2043f545fe39f4d7"
+          }
+        }
+      }
+    },
+    "large-format-single": {
+      "candidate": "v25-r1",
+      "stable": null,
+      "rollback": null,
+      "history": {
+        "v25-r1": {
+          "sourceCommit": "8d6b4734bcc7b27b66c95be40f5ff2ca17faa75f",
+          "recipeSHA256": "23c6ce4734e34e9174b344174ad3983e2e0f1cb8b3547e04c48fd1bd6a99f1ef",
+          "templateCommit": "ef4a2a8f1c3f1e3dc151461dd42fc2469c37c37b",
+          "members": {},
+          "artifacts": {
+            "Even-Automation-large-format-single-v25-r1-preview.zip": "fcb0562434ffe77cd16ffc8e8c5b47396b76bab3592362d730bef7cf89d7b14a",
+            "Even-Automation-large-format-single-v25-r1-preview.sha256": "ddae7434a1cfab56f903f863d8243d3365958ad893522f21fa1dd81a0986c0e2",
+            "Even-Automation-large-format-single-v25-r1-preview.json": "92440cbebb35b18a7eb32001423aa0b30d1d80933479dcbebdb0d9f92ab5a3b1"
+          }
+        }
+      }
+    },
+    "large-format-batch": {
+      "candidate": null,
+      "stable": null,
+      "rollback": null,
+      "history": {}
+    },
+    "illustrator": {
+      "candidate": "v0.1.0-r1",
+      "stable": null,
+      "rollback": null,
+      "history": {
+        "v0.1.0-r1": {
+          "sourceCommit": "919da86955d22a1aa2fcbc3f269f31542a728930",
+          "recipeSHA256": "5de0eb0a8e720d96d67fc5f405c3bef9c323ab575aebaa6d1a71fe7b6c3336bb",
+          "templateCommit": "ef4a2a8f1c3f1e3dc151461dd42fc2469c37c37b",
+          "members": {
+            "artboard-rename": "v06-r1",
+            "western-text-format": "v03-r1"
+          },
+          "artifacts": {
+            "Even-Automation-illustrator-v0.1.0-r1-preview.zip": "060dc6cf80172b4d82fac52d4e7a42de855eb8433d73089a5a46b865728982cc",
+            "Even-Automation-illustrator-v0.1.0-r1-preview.sha256": "e1117e79a8c0896fa4156f41c86303c4b64e86335fdc1b61b1aedc4cf878741c",
+            "Even-Automation-illustrator-v0.1.0-r1-preview.json": "1a3fabd472494ef7f1b6ad019fb544ee5ece2cb6dcecd8707cf9375ab4003a0d"
+          }
+        }
+      }
+    }
+  }
+}
