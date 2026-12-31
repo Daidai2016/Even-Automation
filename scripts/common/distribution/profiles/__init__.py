@@ -8,7 +8,8 @@ def validate(item, require):
     if item.get("profile") == "photoshop":
         return photoshop.validate(item, require)
     require(item["id"] not in (photoshop.SINGLE, photoshop.BATCH)
-            and "buildRules" not in item, "禁止将 Photoshop 脚本作为普通脚本打包")
+            and ("buildRules" not in item or (item.get("buildRules") == "1.4.0"
+            and item.get("profile") == DEFAULT)), "禁止将 Photoshop 脚本作为普通脚本打包")
     require(item.get("profile", DEFAULT) == DEFAULT and not item.get("templates")
             and not item.get("licenseFiles"), "只允许 Illustrator 单文件规则")
     illustrator.validate(item, require)

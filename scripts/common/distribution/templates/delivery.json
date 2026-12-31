@@ -1,0 +1,14 @@
+{
+  "artboard-rename": [
+    "Illustrator 画板重命名",
+    "按 EXAMPLE.md 新建多个画板，检查名称与顺序。"
+  ],
+  "western-text-format": [
+    "Illustrator 西文字符处理",
+    "按 EXAMPLE.md 测试中西文混排，检查未选择范围。"
+  ],
+  "large-format-single": [
+    "Photoshop 单文件大幅面处理",
+    "阅读 SAFETY.md，用 EXAMPLE.md 的副本练习并逐项检查 EXPECTED_RESULTS.md。"
+  ]
+}

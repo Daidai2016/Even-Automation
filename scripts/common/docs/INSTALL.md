@@ -2,6 +2,8 @@
 
 [首页](../../../README.md) · [选择脚本](CATALOG.md) · [来源与许可](THIRD_PARTY.md)
 
+试用本地预演包前，请在空目录按[收件端校验步骤](../distribution/REHEARSAL.md)核实独立取得的摘要和包内结构。核对版本、修订号及撤回状态后再解压，保留旧版与原始文件。
+
 从[下载页](DOWNLOAD.md)构建 V25 后先查阅包内 `SAFETY.md`，只打开已保存的试验副本。V33 不提供候选包，参阅[风险](../distribution/templates/batch-safety.md)、[专项验收计划](../distribution/templates/batch-expected.md)和[恢复说明](../distribution/templates/batch-recovery.md)。
 
 ## 运行前
