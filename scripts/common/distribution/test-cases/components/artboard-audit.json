@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "id": "artboard-audit",
+  "profile": "illustrator",
+  "version": 1,
+  "environment": [
+    "os",
+    "canvas",
+    "units",
+    "language"
+  ],
+  "precondition": "仅打开合成练习副本，按 EXAMPLE.md 建三画板。记录初始状态，手动运行已核验的单文件候选。",
+  "forbidden": "不安装，不改图层、画板、选区或首选项，不保存、导出、关闭文档或自动写入剪贴板。",
+  "cases": [
+    {
+      "id": "AI-01",
+      "check": "failure",
+      "steps": "无打开文档时通过其他脚本入口运行",
+      "expected": "提示无文档并安全退出",
+      "runs": 1
+    },
+    {
+      "id": "AI-02",
+      "check": "normal",
+      "steps": "单画板普通画布副本运行，比例保持待定",
+      "expected": "显示设计宽高，成品列为问号",
+      "runs": 1
+    },
+    {
+      "id": "AI-03",
+      "check": "normal",
+      "steps": "打开三画板练习副本，对照面板",
+      "expected": "名称、方向和设计尺寸与面板一致",
+      "runs": 1
+    },
+    {
+      "id": "AI-04",
+      "check": "normal",
+      "steps": "不设统一目标，选择全部",
+      "expected": "按 1、2、3 顺序列出，不误判对单通过",
+      "runs": 1
+    },
+    {
+      "id": "AI-05",
+      "check": "normal",
+      "steps": "预先激活第 2 块，仅查当前",
+      "expected": "只显示编号 2，活动画板不变",
+      "runs": 1
+    },
+    {
+      "id": "AI-06",
+      "check": "normal",
+      "steps": "指定 1,3 或 2-3",
+      "expected": "按原始编号选取，未选画板不参与尺寸比较",
+      "runs": 1
+    },
+    {
+      "id": "AI-07",
+      "check": "normal",
+      "steps": "指定 3,2,2，1:10，订单 800×2000 mm，容差 2",
+      "expected": "按 2、3 输出两行，左符合，右高度少 100 mm",
+      "runs": 1
+    },
+    {
+      "id": "AI-08",
+      "check": "failure",
+      "steps": "输入 0、4 或空白指定范围",
+      "expected": "提示错误，不能查看旧报告",
+      "runs": 1
+    },
+    {
+      "id": "AI-09",
+      "check": "failure",
+      "steps": "输入 3-1、字母或缺失区间端点",
+      "expected": "拒绝非法范围，修正后恢复",
+      "runs": 1
+    },
+    {
+      "id": "AI-10",
+      "check": "normal",
+      "steps": "检查 80×200 mm 后依次切换 cm、m 并重填目标",
+      "expected": "8×20 cm、0.08×0.2 m，切换时清空目标且容差归零",
+      "runs": 1
+    },
+    {
+      "id": "AI-11",
+      "check": "normal",
+      "steps": "第一块分别用 1:1 和 1:10",
+      "expected": "分别为 600×300 和 6000×3000 mm",
+      "runs": 1
+    },
+    {
+      "id": "AI-12",
+      "check": "failure",
+      "steps": "第二块用自定义 2:3，再清空或输入零比例",
+      "expected": "先为 120×300 mm，非法时阻止报告",
+      "runs": 1
+    },
+    {
+      "id": "AI-13",
+      "check": "normal",
+      "steps": "1:1，实测宽 80 mm，高 200 mm，容差 2 mm，对比目标宽 78、77.9 mm",
+      "expected": "边界符合，超过容差不符合，按未取整值核对",
+      "runs": 1
+    },
+    {
+      "id": "AI-14",
+      "check": "normal",
+      "steps": "横向、纵向、正方形和负坐标样例分别核对",
+      "expected": "方向与绝对宽高正确，未自动调换宽高",
+      "runs": 1
+    },
+    {
+      "id": "AI-15",
+      "check": "normal",
+      "steps": "对照已确认的普通画布毫米读数与脚本结果",
+      "expected": "单位与画布倍率只换算一次",
+      "runs": 1
+    },
+    {
+      "id": "AI-16",
+      "check": "failure",
+      "steps": "用已知尺寸的大画布副本核对倍率，另查缺少倍率的环境",
+      "expected": "有倍率时尺寸正确，缺倍率且无法确认普通画布时停止，条件不足保持待测",
+      "runs": 1
+    },
+    {
+      "id": "AI-17",
+      "check": "normal",
+      "steps": "分别测试仅大小写和首尾空格不同的重名，指定其中一块",
+      "expected": "重名提示覆盖全文，尺寸仅查所选范围",
+      "runs": 1
+    },
+    {
+      "id": "AI-18",
+      "check": "normal",
+      "steps": "用可构造的空白、保留名、标点及尾点样例核对",
+      "expected": "风险有提示，不重命名，不承诺可写入",
+      "runs": 1
+    },
+    {
+      "id": "AI-19",
+      "check": "normal",
+      "steps": "手动复制全部画板报告到脱敏纯文本，核对表头与六列数据",
+      "expected": "ARTBOARD-AUDIT/1、数量、编号、制表符及数值符合示例",
+      "runs": 1
+    },
+    {
+      "id": "AI-20",
+      "check": "failure",
+      "steps": "成功生成后更改范围、比例、单位及目标",
+      "expected": "旧报告失效，重新检查后才可查看",
+      "runs": 1
+    },
+    {
+      "id": "AI-21",
+      "check": "normal",
+      "steps": "在目标界面语言和显示缩放下操作输入、滚动及报告窗口",
+      "expected": "控件可读，字段可输入，提示及结果不被遮挡",
+      "runs": 1
+    },
+    {
+      "id": "AI-22",
+      "check": "recovery",
+      "steps": "取消或关闭报告和主窗口，再次临时运行",
+      "expected": "正常退出重开，无自动保存或遗留弹窗",
+      "runs": 1
+    },
+    {
+      "id": "AI-23",
+      "check": "isolation",
+      "steps": "前后对照活动画板、矩形、名称、顺序、选区、图层、原件及其他副本",
+      "expected": "文档内容与保存状态不变，其他副本不受影响",
+      "runs": 1
+    },
+    {
+      "id": "AI-24",
+      "check": "recovery",
+      "steps": "不点复制，关闭检查窗口并核对环境及输出目录",
+      "expected": "无保存请求、导出文件、自动剪贴板写入或首选项变化",
+      "runs": 1
+    }
+  ],
+  "publish": false
+}
