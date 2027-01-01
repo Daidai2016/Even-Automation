@@ -8,7 +8,7 @@
 
 | 任务 | 使用说明 | 可以先试什么 |
 | --- | --- | --- |
-| 只读检查画板名称、尺寸与制作比例 | [画板信息检查 V01](scripts/illustrator/docs/artboard-audit.md) | [练习三画板对单](scripts/illustrator/examples/artboard-audit/README.md) |
+| 只读检查画板名称、尺寸与制作比例 | [画板信息检查 V02 开发版，待复测](scripts/illustrator/docs/artboard-audit.md) | [练习三画板对单](scripts/illustrator/examples/artboard-audit/README.md) |
 | 按序号、文档名与尺寸命名画板 | [画板批量重命名 V06](scripts/illustrator/docs/artboard-rename.md) | [只改第 1、3 块画板](scripts/illustrator/examples/artboard-rename/README.md) |
 | 在中英混排中找出英文和数字 | [选中西文字符 V03](scripts/illustrator/docs/western-text-format.md) | [检查字号调整范围](scripts/illustrator/examples/western-text-format/README.md) |
 
