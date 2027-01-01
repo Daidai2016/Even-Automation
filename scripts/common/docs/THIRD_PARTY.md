@@ -10,7 +10,7 @@
 
 | 脚本 | 源码可见信息 | 外部运行条件 |
 | --- | --- | --- |
-| 画板信息检查 [V02 候选](../../illustrator/docs/artboard-audit.md) 与 [V01 旧版](../../illustrator/jsx/artboard_audit_v01.jsx) | 本仓原创脚本与合成练习，公开署名及权属待核 | Illustrator 与 ScriptUI，素材不随包提供，商用与再分发待核 |
+| [画板信息检查](../../illustrator/docs/artboard-audit.md)（V03 开发中）、[V02 候选](../../illustrator/jsx/artboard_audit_v02.jsx)、[V01 旧版](../../illustrator/jsx/artboard_audit_v01.jsx) | 本仓原创脚本与合成练习，公开署名及权属待核 | Illustrator 与 ScriptUI，素材不随包提供，商用与再分发待核 |
 | [画板批量重命名 V06](../../illustrator/docs/artboard-rename.md) | 文件头署名 Even Wu | Illustrator |
 | [选中西文字符 V03](../../illustrator/docs/western-text-format.md) | 未见独立许可声明 | Illustrator，调整字体时需相应字体可用 |
 | [大画面单文件输出 V25](../../photoshop/docs/large-format-single.md) | 文件头署名 Huaping Woo | Photoshop |

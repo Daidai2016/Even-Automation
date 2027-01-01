@@ -10,17 +10,17 @@
 
 ## Illustrator
 
-只运行脚本时，从源码页面保存原始 JSX 即可。需要离线说明和练习样例时，可在完整仓库中构建候选 ZIP。画板信息检查请核对 V02 文件名，V01 仅供追溯，尚未发布预构建 ZIP。
+只运行脚本时，从源码页面保存原始 JSX 即可。需要离线说明和练习样例时，可在完整仓库中构建候选 ZIP。画板检查的当前候选仍是 V02。另有 [V03 开发版](../../illustrator/jsx/artboard_audit_v03.jsx)，未登记且尚待真机回归。V01 仅供追溯，尚未发布预构建 ZIP。
 
 | 使用说明 | 查看源码 | 取得源码快照中的原文件 | 本地构建 ID |
 | --- | --- | --- | --- |
-| [画板信息检查 V02（待复测）](../../illustrator/docs/artboard-audit.md) | [JSX](../../illustrator/jsx/artboard_audit_v02.jsx) | [V02 原文件](https://github.com/Daidai2016/Even-Automation/raw/9a87acb58989d76c784520955944b7187a1ba4a8/scripts/illustrator/jsx/artboard_audit_v02.jsx) | `artboard-audit` |
+| [画板信息检查（当前文档为 V03）](../../illustrator/docs/artboard-audit.md) | [V02 候选脚本](../../illustrator/jsx/artboard_audit_v02.jsx) | [V02 原文件](https://github.com/Daidai2016/Even-Automation/raw/9a87acb58989d76c784520955944b7187a1ba4a8/scripts/illustrator/jsx/artboard_audit_v02.jsx) | `artboard-audit` |
 | [画板批量重命名 V06](../../illustrator/docs/artboard-rename.md) | [JSX](../../illustrator/jsx/artboard_rename_v06.jsx) | [V06 原文件](https://github.com/Daidai2016/Even-Automation/raw/919da86955d22a1aa2fcbc3f269f31542a728930/scripts/illustrator/jsx/artboard_rename_v06.jsx) | `artboard-rename` |
 | [选中西文字符 V03](../../illustrator/docs/western-text-format.md) | [JSX](../../illustrator/jsx/western_text_format_v03.jsx) | [V03 原文件](https://github.com/Daidai2016/Even-Automation/raw/919da86955d22a1aa2fcbc3f269f31542a728930/scripts/illustrator/jsx/western_text_format_v03.jsx) | `western-text-format` |
 
 ## 画板信息检查 V02 · v02-r1
 
-[当前候选](../distribution/recipes/artboard-audit/v02-r1.json)锁定源码提交 `9a87acb`，仅供本地回归。真机、人工和授权核对尚未完成。原[历史候选](../distribution/recipes/artboard-audit/v01-r1.json)未通过真机验收。V01 的毫米和厘米读数存在数量级错误，禁止用于生产对单。
+[当前候选](../distribution/recipes/artboard-audit/v02-r1.json)锁定源码提交 `9a87acb`，仅供本地回归。本版仍需核实 AI-16 缺倍率场景。人工审核和授权结论尚未正式登记。原[历史候选](../distribution/recipes/artboard-audit/v01-r1.json)未通过真机验收。V01 的毫米和厘米读数存在数量级错误，禁止用于生产对单。
 
 从仓库根目录使用 Python 3.10 或更新版本。`build` 和 `verify` 使用当前候选，`version-check` 比对全部登记版本。`rebuild` 按版本分别还原，保留独立的 ZIP、校验文件和报告。
 

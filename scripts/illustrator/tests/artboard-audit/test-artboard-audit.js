@@ -6,11 +6,13 @@ const vm = require("node:vm");
 const path = require("node:path");
 const cases = require("./cases.json");
 const args = process.argv.slice(2);
-const version = args[0] === "--version" ? args.splice(0, 2)[1] : "02";
-if (!["01", "02"].includes(version) || args.length > 1 ||
-        (args.length && args[0] !== "--reports" && !(version === "02" && args[0] === "--probe"))) {
-    throw Error("Usage: test-artboard-audit.js [--version 01|02] [--reports|--probe (02 only)]");
+const version = args[0] === "--version" ? args.splice(0, 2)[1] : "03";
+if (!["01", "02", "03"].includes(version) || args.length > 1 ||
+        (args.length && args[0] !== "--reports" && !(version !== "01" && args[0] === "--probe"))) {
+    throw Error("Usage: test-artboard-audit.js [--version 01|02|03] [--reports|--probe (V02+)]");
 }
+const isV3 = version === "03";
+const duplicateLabel = isV3 ? "全文档重名" : "重名";
 const filename = path.resolve(__dirname, "../../jsx/artboard_audit_v" + version + ".jsx");
 const jsx = fs.readFileSync(filename, "utf8").replace(/^#target illustrator\r?\n/, "");
 assert(!jsx.includes("#target"));
@@ -54,7 +56,7 @@ for (const [one, other, flag] of cases.names) {
     check("名称 " + one, () => {
         const result = run({mode:1, boards:[[one,10,20],[other,20,40]]});
         assert.equal(result.rows.length, 1);
-        if (flag) assert(result.rows[0].flags.includes(flag));
+        if (flag) assert(result.rows[0].flags.includes(flag === "重名" ? duplicateLabel : flag));
         else assert.equal(result.warnings, 0);
     });
 }
@@ -113,7 +115,7 @@ function dialog(doc) {
             items:[], subItems:Array.from({length:5}, () => ({})), show(){},
             removeAll(){ this.items.length = 0; },
             add(kind, bounds, label) {
-                const child = widget(kind, label);
+                const child = widget(kind, label === undefined ? bounds : label);
                 this.items.push(child);
                 return child;
             }
@@ -197,24 +199,24 @@ check("自定义比例不能为空", () => {
 // Copy just the actual conversion helper to a standalone diagnostic. No document access.
 function unitProbe() {
     const source = jsx.match(/^    function unitFactor\(unit\) \{[\s\S]*?^    \}/m);
-    assert(source, "找不到 V02 单位函数");
+    assert(source, "缺少当前版本的单位函数");
     assert(!source[0].includes("?"), "单位分支不得使用条件运算符");
     return [
         "#target illustrator",
-        "// V02 unit check only. Expected mm, cm, m, invalid = 1, 10, 1000, 0.",
+        "// V" + version + " unit check only. Expected mm, cm, m, invalid = 1, 10, 1000, 0.",
         "(function () {", source[0],
-        '    alert("V02 mm, cm, m, invalid = " + [unitFactor("mm"), unitFactor("cm"),',
+        '    alert("V' + version + ' mm, cm, m, invalid = " + [unitFactor("mm"), unitFactor("cm"),',
         '        unitFactor("m"), unitFactor("px")].join(", "));',
         "}());", ""
     ].join("\n");
 }
 
-if (version === "02") {
-    check("单位检查样例与 V02 源码一致", () => {
+if (version !== "01") {
+    check("单位探针符合所选版本", () => {
         const messages = [];
         vm.runInNewContext(unitProbe().replace(/^#target illustrator\n/, ""),
             {alert:message => messages.push(message)}, {timeout:2000});
-        assert.deepEqual(messages, ["V02 mm, cm, m, invalid = 1, 10, 1000, 0"]);
+        assert.deepEqual(messages, ["V" + version + " mm, cm, m, invalid = 1, 10, 1000, 0"]);
     });
     check("避免 ExtendScript 连续或嵌套条件运算符", () => {
         const stripped = jsx.replace(/"(?:\\.|[^"\\])*"|\/\/[^\n]*|\/\^.*?\/[gi]*/g, "");
@@ -229,7 +231,7 @@ if (version === "02") {
         const [refresh,view] = ui.get("button");
         refresh.onClick();
         const rows = ui.get("listbox")[0].items;
-        assert.equal(rows[0].subItems[0].text,"1234567…");
+        assert.equal(rows[0].subItems[0].text,isV3 ? "1234…试长名称" : "1234567…");
         assert.equal(rows[0].subItems[4].text,"未对单");
         assert.equal(rows[2].subItems[0].text,"（空白）");
         view.onClick();
@@ -249,9 +251,11 @@ if (version === "02") {
         refresh.onClick();
         const rows = ui.get("listbox")[0].items;
         assert.equal(rows.length,18);
-        assert.equal(rows[0].subItems[0].text,rows[1].subItems[0].text);
+        const previews = rows.map(r=>r.subItems[0].text);
+        if (isV3) assert.notEqual(previews[0], previews[1]);
+        else assert.equal(previews[0], previews[1]);
         assert.deepEqual(rows.map(r=>r.subItems[4].text),
-            ["重名", ...Array(15).fill("未对单"), "重名", "文件名风险"]);
+            [duplicateLabel, ...Array(15).fill("未对单"), duplicateLabel, "文件名风险"]);
         view.onClick();
         const lines = ui.get("edittext").pop().text.split("\n");
         assert.equal(lines[3],"count=18");
@@ -301,7 +305,7 @@ if (version === "02") {
                 const final = multiplier ? [80*multiplier/n,200*multiplier/n] : ["?","?"];
                 const cols = ui.get("listbox")[0].items[0].subItems;
                 assert.equal(cols[1].text,w+" × "+h);
-                assert.equal(cols[2].text,final.join(" × "));
+                assert.equal(cols[2].text,isV3 && scale === "?" ? "比例待定" : final.join(" × "));
                 const tsv = ui.get("edittext").pop().text;
                 assert.equal(tsv,["ARTBOARD-AUDIT/1","unit="+unit,"scale="+scale,"count=1",
                     "index\tname\twidth\theight\tactualW\tactualH",[1,"板",w,h,...final].join("\t")].join("\n"));
@@ -324,6 +328,120 @@ if (version === "02") {
         const r = run({...order,boards:[["微差",80.00000003,200]]}).rows[0];
         assert.equal(r.fields[4],"800");
         assert.deepEqual(Array.from(r.flags),["宽不符"]);
+    });
+}
+if (isV3) {
+    const texts = ui => ui.get("statictext").map(c => c.text);
+    const rows = ui => ui.get("listbox")[0].items;
+    function setChoice(ui, index, value) {
+        const field = ui.get("dropdownlist")[index];
+        field.selection = value;
+        field.onChange();
+    }
+    function copyArea(ui) {
+        const view = ui.get("button")[1];
+        assert(view.enabled);
+        view.onClick();
+        return ui.get("edittext").at(-1).text;
+    }
+    check("展示条件与复制提示不进入协议", () => {
+        const ui = dialog(mock(cases.reports[0].boards));
+        assert(texts(ui).some(t => t.includes("所选画板共用同一目标，不同规格请分组检查")));
+        assert.equal(ui.get("dropdownlist")[1].selection.text, "比例待定");
+        assert(rows(ui).every(r => r.subItems[2].text === "比例待定"));
+        assert.equal(copyArea(ui), run({boards:cases.reports[0].boards,scale:"?"}).report);
+        const labels = ui.windows[1].items.filter(c => c.type === "statictext").map(c => c.text);
+        assert(labels.some(t => /画板名称可能含客户信息.*脱敏.*手动全选复制/.test(t)));
+        assert.equal(labels.filter(t => t.includes("对单时请另附订单和容差")).length, 1);
+    });
+    check("第 9、10 行和第 18 行预览与原始报告", () => {
+        const names = Array.from({length:18}, (_,i) => "练习画板" + (i+1));
+        const prefix = "户外练习展板同一批次长名称";
+        names[8] = prefix + "1234567890";
+        names[9] = prefix + "1234567891";
+        names[17] = prefix + "1234567898";
+        const ui = dialog(mock(names.map(n => [n,80,200])));
+        setChoice(ui,1,4);
+        for (const group of [names.map((_,i)=>i+1),[9,10,18]]) {
+            if (group.length === 3) {
+                setChoice(ui,0,2);
+                ui.get("edittext")[0].text = "18,9,10";
+            }
+            ui.get("button")[0].onClick();
+            const lines = copyArea(ui).split("\n").slice(5);
+            assert.equal(lines.length, group.length);
+            assert.deepEqual(rows(ui).map(r => Number(r.text)), group);
+            group.forEach((id,n) => {
+                const name = names[id-1];
+                const cols = rows(ui)[n].subItems;
+                assert.equal(cols[0].text, name.length <= 9 ? name : "户外练…" + name.slice(-5));
+                assert.equal(cols[4].text,"未对单");
+                assert.equal(lines[n], [id,name,80,200,800,2000].join("\t"));
+            });
+        }
+    });
+    check("两端截断不得留下孤立代理项", () => {
+        const names = [];
+        for (let i=0; i<6; i++) {
+            for (let j=0; j<6; j++) names.push("甲".repeat(i)+"😀长名称试样🧪"+"乙".repeat(j));
+        }
+        const ui = dialog(mock(names.map(n=>[n,80,200])));
+        rows(ui).forEach((r,i) => {
+            const value = r.subItems[0].text;
+            assert.equal(decodeURIComponent(encodeURIComponent(value)), value);
+            assert(value.length <= 9);
+            if (names[i].length <= 9) return assert.equal(value, names[i]);
+            const [left,right] = value.split("…");
+            assert(left && right && names[i].startsWith(left) && names[i].endsWith(right));
+        });
+    });
+    check("相同预览不等于重名，重名不等于文件名风险", () => {
+        const names = ["画板名称第一组相同尾巴","画板名称第二组相同尾巴","Panel","pAnEl","CON","  "];
+        const ui = dialog(mock(names.map(n=>[n,80,200])));
+        setChoice(ui,0,2);
+        setChoice(ui,1,1);
+        ui.get("edittext")[0].text = "1-3,5,6";
+        ui.get("button")[0].onClick();
+        assert.equal(rows(ui)[0].subItems[0].text,rows(ui)[1].subItems[0].text);
+        assert.deepEqual(rows(ui).map(r=>r.subItems[4].text),
+            ["未对单","未对单","全文档重名","文件名风险","空白名 / 文件名风险"]);
+        assert.doesNotMatch(copyArea(ui),/重名|风险|空白名/);
+    });
+    check("单位改变到重填的完整对单流程", () => {
+        const ui = dialog(mock(cases.reports[0].boards));
+        const [refresh,view] = ui.get("button");
+        setChoice(ui,0,2);
+        setChoice(ui,1,4);
+        const [spec,,w,h,tol] = ui.get("edittext");
+        spec.text = "3,2,2";
+        ui.get("checkbox")[0].value = true;
+        ui.get("checkbox")[0].onClick();
+        for (const multiple of [1,10,1000,1]) {
+            setChoice(ui,2,[1,10,1000].indexOf(multiple));
+            assert(texts(ui).some(t=>t.includes("请重新输入目标和容差")));
+            assert.deepEqual([w.text,h.text,tol.text],["","","0"]);
+            assert(!view.enabled && rows(ui).length === 0);
+            view.onClick();
+            assert.equal(ui.windows.length,1);
+            [w.text,h.text,tol.text] = [800,2000,2].map(v=>String(v/multiple));
+            refresh.onClick();
+            assert(view.enabled);
+            assert.deepEqual(rows(ui).map(r=>[r.text,r.subItems[4].text]),
+                [["2","尺寸符合"],["3","高不符"]]);
+        }
+    });
+    check("仅模拟缺倍率时撤销普通画布确认", () => {
+        const ui = dialog({name:"普通画布模拟",artboards:mock([["A",30,60]]).artboards});
+        const confirm = ui.get("checkbox")[0];
+        const [refresh,view] = ui.get("button");
+        for (const allowed of [false,true,false]) {
+            confirm.value = allowed;
+            confirm.onClick();
+            refresh.onClick();
+            assert.equal(view.enabled,allowed);
+            assert.equal(rows(ui).length, Number(allowed));
+            if (!allowed) assert(texts(ui).some(t => t.includes("宿主未提供画布倍率")));
+        }
     });
 }
 if (args[0] === "--reports") process.stdout.write(JSON.stringify(generated));

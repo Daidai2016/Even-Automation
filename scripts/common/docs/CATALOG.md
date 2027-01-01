@@ -2,7 +2,7 @@
 
 [首页](../../../README.md) · [下载与本地试用](DOWNLOAD.md) · [运行方法](INSTALL.md) · [更新记录](CHANGELOG.md) · [使用条件](THIRD_PARTY.md)
 
-[画板信息检查 V02](../../illustrator/docs/artboard-audit.md) 已登记为[独立候选 v02-r1](../distribution/recipes/artboard-audit/v02-r1.json)，待真机回归。源码说明保留冻结时的开发状态。[旧候选 v01-r1](../distribution/recipes/artboard-audit/v01-r1.json) 未通过真机验收。两个版本均未加入合集或对外发布。
+[画板信息检查](../../illustrator/docs/artboard-audit.md) 的当前说明适用于 V03 开发版。[已登记候选 v02-r1](../distribution/recipes/artboard-audit/v02-r1.json) 仍有 AI-16 缺倍率分支待测。[旧候选 v01-r1](../distribution/recipes/artboard-audit/v01-r1.json) 未通过真机验收。两个版本均未加入合集或对外发布。
 
 查看[专项验收与风险分级](../distribution/ACCEPTANCE.md)可了解每类组件需要验证的范围。合集按成员最高风险处理。
 
@@ -24,7 +24,7 @@
 
 ## 怎么选
 
-- 画板只读检查 V02 待真机复测。V01 有单位换算问题，请勿用于生产对单。需要改名时再单独评估 V06。
+- [V03 开发源码](../../illustrator/jsx/artboard_audit_v03.jsx) 尚未登记或真机验证。表格保留登记版本 V02 的单文件入口。V01 有单位换算问题，请勿用于生产对单。需要改名时再单独评估 V06。
 - 只要改画板面板里的名字，选 V06。只要改混排文字，选 V03。
 - 先核一张图的尺寸和报告，选 V25。两张以上同一制作比例的文件，先用 V33 做[小批量试验](../../photoshop/examples/large-format-batch/README.md)。
 - 如果需要增加像素、修复清晰度或交付可编辑的分层 TIFF，两个大画面输出脚本都不适合直接完成该任务。
