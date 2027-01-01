@@ -82,6 +82,24 @@
           }
         }
       }
+    },
+    "artboard-audit": {
+      "candidate": "v01-r1",
+      "stable": null,
+      "rollback": null,
+      "history": {
+        "v01-r1": {
+          "artifacts": {
+            "Even-Automation-artboard-audit-v01-r1-preview.json": "a48596f3dad265e8cde7ffb6e1cb4e19b6e9979ded541f54374919a92457c37c",
+            "Even-Automation-artboard-audit-v01-r1-preview.sha256": "1d73bab56d8dea56959a81437ae482c53676f3be529a620887ca7d0d084df66d",
+            "Even-Automation-artboard-audit-v01-r1-preview.zip": "cff6bb5dc7f0f0111264c1cb709ce431e18bdfffdbc8fc6cb90825d1e5e92e5d"
+          },
+          "members": {},
+          "recipeSHA256": "02ff075b05734b003ef871e6253c07ed498f8d927718459749eabbf9406c5175",
+          "sourceCommit": "8986c9843bc7cb5f778810aebbd0cc6c748543c2",
+          "templateCommit": "8986c9843bc7cb5f778810aebbd0cc6c748543c2"
+        }
+      }
     }
   }
 }

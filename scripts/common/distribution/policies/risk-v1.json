@@ -26,6 +26,11 @@
       "risk": "inherit",
       "reason": "取成员最高风险，检查同名和依赖冲突",
       "plan": "collection"
+    },
+    "artboard-audit": {
+      "risk": "medium",
+      "reason": "只读当前文档，在窗口显示画板名称及尺寸。须确认倍率、单位、隐私与关闭后的原件状态。",
+      "plan": "illustrator"
     }
   }
 }

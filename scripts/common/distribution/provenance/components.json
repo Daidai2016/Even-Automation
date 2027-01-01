@@ -76,6 +76,21 @@
       ],
       "redistribution": "pending",
       "reviewStatus": "pending"
+    },
+    "artboard-audit": {
+      "componentId": "artboard-audit",
+      "origin": "original",
+      "sourceCommit": "8986c9843bc7cb5f778810aebbd0cc6c748543c2",
+      "recipeSHA256": "02ff075b05734b003ef871e6253c07ed498f8d927718459749eabbf9406c5175",
+      "author": "待核",
+      "license": "待核",
+      "licenseFiles": [],
+      "attribution": "本仓独立编写的画板检查脚本、说明和合成练习。Illustrator、字体及业务文档不随包提供。公开署名、权利归属与再分发范围待核，请勿转发。",
+      "externalResources": [
+        "Illustrator 宿主和用户测试文档"
+      ],
+      "redistribution": "pending",
+      "reviewStatus": "pending"
     }
   }
 }

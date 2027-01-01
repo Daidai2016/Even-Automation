@@ -2,6 +2,8 @@
 
 [首页](../../../README.md) · [下载与本地试用](DOWNLOAD.md) · [运行方法](INSTALL.md) · [更新记录](CHANGELOG.md) · [使用条件](THIRD_PARTY.md)
 
+[画板信息检查 V01](../../illustrator/docs/artboard-audit.md) 的源码说明保留开发时的状态。当前已登记为[独立候选 v01-r1](../distribution/recipes/artboard-audit/v01-r1.json)，尚未发布，未加入已有合集。
+
 查看[专项验收与风险分级](../distribution/ACCEPTANCE.md)可了解每类组件需要验证的范围。合集按成员最高风险处理。
 
 用[送审条件与历史检查](../distribution/REHEARSAL.md)区分当前候选、已替代修订和暂缓项。可构建仅表示能在本地组装，实际效果及再分发许可仍需分别核实。
@@ -10,17 +12,19 @@
 
 | 工具 ID 与说明 | 目标环境 | 单文件源码 | 写入范围 |
 | --- | --- | --- | --- |
+| [artboard-audit](../../illustrator/docs/artboard-audit.md) | Illustrator，最低版本待验证 | [V01 JSX](../../illustrator/jsx/artboard_audit_v01.jsx) | 只读画板数据，报告手动复制 |
 | [artboard-rename](../../illustrator/docs/artboard-rename.md) | Illustrator 2024 及以上，脚本检查主版本 | [V06 JSX](../../illustrator/jsx/artboard_rename_v06.jsx) | 当前文档的画板名称，不自动保存 |
 | [western-text-format](../../illustrator/docs/western-text-format.md) | Illustrator，未标最低版本 | [V03 JSX](../../illustrator/jsx/western_text_format_v03.jsx) | 选区，可选修改字符属性 |
 | [large-format-single](../../photoshop/docs/large-format-single.md) | Photoshop，未标最低版本 | [V25 JSX](../../photoshop/jsx/large_format_single_file_process_v25.jsx) | 源文件旁输出图像与报告，同名需确认覆盖 |
 | [large-format-batch](../../photoshop/docs/large-format-batch.md) | 脚本注明 Photoshop 2022–2026、Beta，Windows / macOS | [V33 JSX](../../photoshop/jsx/large_format_batch_output_v33.jsx) | 指定位置下生成图像与报告，重名递增编号 |
 
-以上四项均为单文件源码，独立真机复测状态为**待验证**。表内环境信息来自脚本头或检查逻辑。需要固定版本时同时记录源文件名与取得源码的提交。
+以上五项均为单文件源码，独立真机复测状态为**待验证**。表内环境信息来自脚本头或检查逻辑。需要固定版本时同时记录源文件名与取得源码的提交。
 
-[本地候选](DOWNLOAD.md)提供两个 Illustrator 脚本和 Photoshop V25。V33 支持静态检查与隔离模拟，未开放打包。参阅[验收表](../distribution/templates/batch-preflight.md)。
+[本地候选](DOWNLOAD.md)提供三个 Illustrator 脚本和 Photoshop V25。V33 支持静态检查与隔离模拟，未开放打包。参阅[验收表](../distribution/templates/batch-preflight.md)。
 
 ## 怎么选
 
+- 仅检查名称、尺寸和成品比例，选 V01。需要改名时再单独评估 V06。
 - 只要改画板面板里的名字，选 V06。只要改混排文字，选 V03。
 - 先核一张图的尺寸和报告，选 V25。两张以上同一制作比例的文件，先用 V33 做[小批量试验](../../photoshop/examples/large-format-batch/README.md)。
 - 如果需要增加像素、修复清晰度或交付可编辑的分层 TIFF，两个大画面输出脚本都不适合直接完成该任务。

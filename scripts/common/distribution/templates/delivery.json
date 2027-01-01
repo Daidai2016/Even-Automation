@@ -10,5 +10,9 @@
   "large-format-single": [
     "Photoshop 单文件大幅面处理",
     "阅读 SAFETY.md，用 EXAMPLE.md 的副本练习并逐项检查 EXPECTED_RESULTS.md。"
+  ],
+  "artboard-audit": [
+    "Illustrator 画板只读检查",
+    "按 EXAMPLE.md 建三个画板。用指定范围比较尺寸，复制报告并核对选区、活动画板及原件均未改变。"
   ]
 }

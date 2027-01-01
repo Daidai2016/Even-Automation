@@ -81,6 +81,22 @@
         "modifiedRedistribution": "pending",
         "packageRedistribution": "pending"
       }
+    },
+    "artboard-audit": {
+      "origin": "original",
+      "sourceCommit": "8986c9843bc7cb5f778810aebbd0cc6c748543c2",
+      "recipeSHA256": "02ff075b05734b003ef871e6253c07ed498f8d927718459749eabbf9406c5175",
+      "scope": "画板信息检查 V01、说明和合成样例",
+      "reviewFocus": "复核原创脚本、说明、界面文本和示例的署名及许可",
+      "reviewRef": "r1",
+      "uses": {
+        "code": "pending",
+        "commercialUse": "pending",
+        "documentation": "pending",
+        "modifiedRedistribution": "pending",
+        "packageRedistribution": "pending",
+        "sourceRedistribution": "pending"
+      }
     }
   }
 }

@@ -10,16 +10,31 @@
 
 ## Illustrator
 
-只运行脚本时，从源码页面保存原始 JSX 即可。需要离线说明和练习样例时，可在完整仓库中构建候选 ZIP。两个脚本都保留原来的文件名及版本，尚未发布预构建 ZIP。
+只运行脚本时，从源码页面保存原始 JSX 即可。需要离线说明和练习样例时，可在完整仓库中构建候选 ZIP。三个脚本都保留原来的文件名及版本，尚未发布预构建 ZIP。
 
 | 使用说明 | 查看源码 | 取得源码快照中的原文件 | 本地构建 ID |
 | --- | --- | --- | --- |
+| [画板信息检查 V01](../../illustrator/docs/artboard-audit.md) | [JSX](../../illustrator/jsx/artboard_audit_v01.jsx) | [V01 原文件](https://github.com/Daidai2016/Even-Automation/raw/8986c9843bc7cb5f778810aebbd0cc6c748543c2/scripts/illustrator/jsx/artboard_audit_v01.jsx) | `artboard-audit` |
 | [画板批量重命名 V06](../../illustrator/docs/artboard-rename.md) | [JSX](../../illustrator/jsx/artboard_rename_v06.jsx) | [V06 原文件](https://github.com/Daidai2016/Even-Automation/raw/919da86955d22a1aa2fcbc3f269f31542a728930/scripts/illustrator/jsx/artboard_rename_v06.jsx) | `artboard-rename` |
 | [选中西文字符 V03](../../illustrator/docs/western-text-format.md) | [JSX](../../illustrator/jsx/western_text_format_v03.jsx) | [V03 原文件](https://github.com/Daidai2016/Even-Automation/raw/919da86955d22a1aa2fcbc3f269f31542a728930/scripts/illustrator/jsx/western_text_format_v03.jsx) | `western-text-format` |
 
+## 画板信息检查 V01 · v01-r1
+
+[冻结配方](../distribution/recipes/artboard-audit/v01-r1.json)锁定来源提交 `8986c98`。独立构建只生成本地预览，未获对外分发许可。请在本仓根目录使用 Python 3.10 或更新版本。
+
+```sh
+python -IB scripts/common/distribution/build.py build artboard-audit
+python -IB scripts/common/distribution/build.py verify artboard-audit
+python -IB scripts/common/distribution/build.py rebuild artboard-audit v01-r1 --save
+```
+
+比较 `work/distribution/packages/` 下的 ZIP 和 `work/distribution/rebuilds/artboard-audit/v01-r1/` 下的复建副本。该版本 ZIP 的 SHA-256 为 `cff6bb5dc7f0f0111264c1cb709ce431e18bdfffdbc8fc6cb90825d1e5e92e5d`。
+
+先用副本完成三画板练习。脚本不自动改名或保存，报告须手动复制。 [专项验收步骤](../distribution/test-plans/components/artboard-audit.json)尚待真机确认。
+
 ## 构建单项
 
-构建工具 1.6.0 仍可复建原有三个候选与合集，保留原始版本、修订号和校验值。每项的来源提交和运行条件见[组件清单](../distribution/packages.json)。
+构建工具 1.6.1 可复建四个单项候选与原有合集，保留原始版本、修订号和校验值。每项的来源提交和运行条件见[组件清单](../distribution/packages.json)。
 
 在仓库根目录使用 Python 3.10 或更高版本。将最后的 ID 换成另一项可构建并验证另一份候选包。
 

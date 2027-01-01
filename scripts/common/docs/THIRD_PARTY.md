@@ -6,10 +6,11 @@
 
 [授权验收记录](../distribution/REHEARSAL.md)需分别核对原始来源、许可范围和再分发权。证据仅留在本地，不能随候选包流转。校验通过不授予再分发权。
 
-本仓尚未指定统一许可证。下表记录当前四个脚本中可以核对的署名与依赖。未标注许可的文件，转载、修改后分发或打包前请先核实授权。
+本仓尚未指定统一许可证。下表记录当前五个脚本中可以核对的署名与依赖。未标注许可的文件，转载、修改后分发或打包前请先核实授权。
 
 | 脚本 | 源码可见信息 | 外部运行条件 |
 | --- | --- | --- |
+| [画板信息检查 V01](../../illustrator/docs/artboard-audit.md) | 本仓原创脚本与合成练习，公开署名及权属待核 | Illustrator 与 ScriptUI，素材不随包提供，商用与再分发待核 |
 | [画板批量重命名 V06](../../illustrator/docs/artboard-rename.md) | 文件头署名 Even Wu | Illustrator |
 | [选中西文字符 V03](../../illustrator/docs/western-text-format.md) | 未见独立许可声明 | Illustrator，调整字体时需相应字体可用 |
 | [大画面单文件输出 V25](../../photoshop/docs/large-format-single.md) | 文件头署名 Huaping Woo | Photoshop |

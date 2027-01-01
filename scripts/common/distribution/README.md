@@ -1,4 +1,4 @@
-# 本地候选包构建工具 · 1.6.0
+# 本地候选包构建工具 · 1.6.1
 
 [下载与试用](../docs/DOWNLOAD.md) · [组件清单](packages.json) · [测试](tests/test_build.py)
 
@@ -80,6 +80,12 @@ python -IB scripts/common/distribution/build.py catalog
 ## 批量脚本专项审计
 
 [静态检查](profiles/photoshop_batch.py)核对固定摘要以及检查输出、保存、关闭、批处理和异常清理的先后顺序。[专项测试](tests/test_batch.py)在具备 Node.js 时使用固定源码片段与内存对象，检查空目录、中止、保存失败、部分关闭、混合输入、清缓存和异常恢复。无 Node.js 时跳过相应模拟。真机使用前查阅[风险](templates/batch-safety.md)、[验收表](templates/batch-preflight.md)和[恢复说明](templates/batch-recovery.md)。此流程不会执行 Photoshop 或解除禁用。
+
+## 新增单项的说明和验收
+
+[画板信息检查 V01 v01-r1](recipes/artboard-audit/v01-r1.json) 使用包格式 2、构建规则 1.4.0，限单独构建。`guideSections` 指定锁定源码说明中需要保留的二级标题，构建时只提取这些使用章节，并将入口路径改为包内路径。标题缺失、重复或为空时停止。不要直接编辑旧配方或改写归档输入文件。
+
+1.4.0 单项在 `test-plans/components/<id>.json` 登记专项步骤，保留原宿主类型和风险分级。用 `test-plan artboard-audit` 核对[本项计划](test-plans/components/artboard-audit.json)，用 `version-check artboard-audit` 核对历史产物。工具补丁不改变旧包的构建规则。
 
 ## 登记与升级
 

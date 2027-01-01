@@ -55,6 +55,17 @@
         "western-text-format"
       ],
       "shared": []
+    },
+    "artboard-audit": {
+      "runtime": [
+        "Illustrator ExtendScript 与 ScriptUI"
+      ],
+      "required": [
+        "Illustrator ExtendScript 与 ScriptUI"
+      ],
+      "optional": [],
+      "members": [],
+      "shared": []
     }
   }
 }

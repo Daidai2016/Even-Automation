@@ -31,6 +31,12 @@
       "state": "candidate",
       "kind": "collection",
       "related": []
+    },
+    "artboard-audit": {
+      "scope": "independent",
+      "state": "candidate",
+      "kind": "illustrator",
+      "related": []
     }
   }
 }
