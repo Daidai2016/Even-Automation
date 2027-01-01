@@ -80,8 +80,8 @@
     "artboard-audit": {
       "componentId": "artboard-audit",
       "origin": "original",
-      "sourceCommit": "8986c9843bc7cb5f778810aebbd0cc6c748543c2",
-      "recipeSHA256": "02ff075b05734b003ef871e6253c07ed498f8d927718459749eabbf9406c5175",
+      "sourceCommit": "9a87acb58989d76c784520955944b7187a1ba4a8",
+      "recipeSHA256": "285d74a3f6a3b30a7337196707370860feb85792bc4531701c0151be14b95885",
       "author": "待核",
       "license": "待核",
       "licenseFiles": [],

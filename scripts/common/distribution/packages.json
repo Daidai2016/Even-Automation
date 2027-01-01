@@ -209,9 +209,9 @@
     {
       "id": "artboard-audit",
       "name": "画板信息检查",
-      "version": "01",
+      "version": "02",
       "revision": 1,
-      "entry": "scripts/illustrator/jsx/artboard_audit_v01.jsx",
+      "entry": "scripts/illustrator/jsx/artboard_audit_v02.jsx",
       "runtime": [
         "Illustrator ExtendScript 与 ScriptUI"
       ],
@@ -240,13 +240,13 @@
         "运行与移除",
         "判断规则"
       ],
-      "sourceCommit": "8986c9843bc7cb5f778810aebbd0cc6c748543c2",
-      "sourceVersion": "01",
+      "sourceCommit": "9a87acb58989d76c784520955944b7187a1ba4a8",
+      "sourceVersion": "02",
       "buildRules": "1.4.0",
       "inputs": {
-        "scripts/illustrator/jsx/artboard_audit_v01.jsx": "e8d06c2b44b5be15123ec186d4673b040af43c04afe16a9bedd0cb94a369f86e",
-        "scripts/illustrator/docs/artboard-audit.md": "ed0ff3c5b66bd24a9a07a88b55f0d41a7f7a110886566e0fc125040180ac571b",
-        "scripts/illustrator/examples/artboard-audit/README.md": "cae04bfc5557258d7205eef9472287fc3f75e255872769d0a62b8ca39da9aedf"
+        "scripts/illustrator/jsx/artboard_audit_v02.jsx": "6db5de11c239bdb9c43e91ec5c32683b28974b005936e942f94ce50136779c61",
+        "scripts/illustrator/docs/artboard-audit.md": "4f10cbad2252c8780c198636892ab156860dd5a075af0f8bff139bbf7196aa39",
+        "scripts/illustrator/examples/artboard-audit/README.md": "54a7a1d57ecd46aa184b511ba4dfad819e319304a24a9723aa503b5d11050e35"
       },
       "requiredDependencies": [
         "Illustrator ExtendScript 与 ScriptUI"
@@ -261,7 +261,7 @@
       "status": "preview",
       "hold": "",
       "notice": "本仓独立编写的画板检查脚本、说明和合成练习。Illustrator、字体及业务文档不随包提供。公开署名、权利归属与再分发范围待核，请勿转发。",
-      "changes": "首次独立候选。支持画板范围、比例与尺寸核对，在窗口提供可复制的画板报告。",
+      "changes": "单位倍率改用显式分支，长名称仅在列表缩略，完整报告仍使用 ARTBOARD-AUDIT/1。待真机回归。",
       "example": "scripts/illustrator/examples/artboard-audit/README.md"
     }
   ],

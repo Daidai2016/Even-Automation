@@ -2,6 +2,14 @@
 
 [操作规范](ACCEPTANCE.md) · [逐项案例](test-cases/components/artboard-audit.json) · [授权准备](RIGHTS.md)
 
+## 本轮回归
+
+`v02-r1` 使用第 2 版案例。先用 `test-review` 核对已有任务、候选与案例摘要。已有本轮待填任务时继续使用，避免重复创建。`v01-r1` 的失败材料仅用于定位问题。新任务必须重新采集环境、结果和证据。
+
+先用 `node scripts/illustrator/tests/artboard-audit/test-artboard-audit.js --version 02 --probe` 输出单位诊断代码。仅在获准启动真实宿主后，先独立检查 mm、cm、m、非法单位依次为 1、10、1000、0。异常时停止，探针不能代替正式检查。
+
+按[回归对照表](../../illustrator/examples/artboard-audit/README.md)交叉核对表格、文本及原始面板。优先核对 AI-02、03、07、10 至 16、19。AI-16 的缺倍率分支没有真实环境时保留待测。AI-21 另查长名称和末列。复测仍须覆盖全部 24 项。
+
 ## 开始前
 
 本轮适用 `artboard-audit`，共 24 项，每项 1 次。从仓库根目录运行。以下查询不启动宿主、不安装、不登记结果。

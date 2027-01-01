@@ -2,7 +2,7 @@
 
 [首页](../../../README.md) · [下载与本地试用](DOWNLOAD.md) · [运行方法](INSTALL.md) · [更新记录](CHANGELOG.md) · [使用条件](THIRD_PARTY.md)
 
-[画板信息检查 V02](../../illustrator/docs/artboard-audit.md) 为开发版，尚未登记候选。[旧候选 v01-r1](../distribution/recipes/artboard-audit/v01-r1.json) 未通过真机验收，未发布，未加入已有合集。
+[画板信息检查 V02](../../illustrator/docs/artboard-audit.md) 已登记为[独立候选 v02-r1](../distribution/recipes/artboard-audit/v02-r1.json)，待真机回归。源码说明保留冻结时的开发状态。[旧候选 v01-r1](../distribution/recipes/artboard-audit/v01-r1.json) 未通过真机验收。两个版本均未加入合集或对外发布。
 
 查看[专项验收与风险分级](../distribution/ACCEPTANCE.md)可了解每类组件需要验证的范围。合集按成员最高风险处理。
 

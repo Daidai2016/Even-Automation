@@ -10,29 +10,36 @@
 
 ## Illustrator
 
-只运行脚本时，从源码页面保存原始 JSX 即可。需要离线说明和练习样例时，可在完整仓库中构建候选 ZIP。三个脚本都保留原来的文件名及版本，尚未发布预构建 ZIP。
+只运行脚本时，从源码页面保存原始 JSX 即可。需要离线说明和练习样例时，可在完整仓库中构建候选 ZIP。画板信息检查请核对 V02 文件名，V01 仅供追溯，尚未发布预构建 ZIP。
 
 | 使用说明 | 查看源码 | 取得源码快照中的原文件 | 本地构建 ID |
 | --- | --- | --- | --- |
-| [画板信息检查 V01（有单位错误，仅供追溯）](../../illustrator/docs/artboard-audit.md) | [JSX](../../illustrator/jsx/artboard_audit_v01.jsx) | [V01 原文件](https://github.com/Daidai2016/Even-Automation/raw/8986c9843bc7cb5f778810aebbd0cc6c748543c2/scripts/illustrator/jsx/artboard_audit_v01.jsx) | `artboard-audit` |
+| [画板信息检查 V02（待复测）](../../illustrator/docs/artboard-audit.md) | [JSX](../../illustrator/jsx/artboard_audit_v02.jsx) | [V02 原文件](https://github.com/Daidai2016/Even-Automation/raw/9a87acb58989d76c784520955944b7187a1ba4a8/scripts/illustrator/jsx/artboard_audit_v02.jsx) | `artboard-audit` |
 | [画板批量重命名 V06](../../illustrator/docs/artboard-rename.md) | [JSX](../../illustrator/jsx/artboard_rename_v06.jsx) | [V06 原文件](https://github.com/Daidai2016/Even-Automation/raw/919da86955d22a1aa2fcbc3f269f31542a728930/scripts/illustrator/jsx/artboard_rename_v06.jsx) | `artboard-rename` |
 | [选中西文字符 V03](../../illustrator/docs/western-text-format.md) | [JSX](../../illustrator/jsx/western_text_format_v03.jsx) | [V03 原文件](https://github.com/Daidai2016/Even-Automation/raw/919da86955d22a1aa2fcbc3f269f31542a728930/scripts/illustrator/jsx/western_text_format_v03.jsx) | `western-text-format` |
 
-## 画板信息检查 V01 · v01-r1
+## 画板信息检查 V02 · v02-r1
 
-旧候选未通过真机验收，mm、cm 读数存在数量级错误，请勿用于生产对单。[V02 开发源码](../../illustrator/jsx/artboard_audit_v02.jsx)待真机回归，尚未登记。以下命令仍对应 V01。
+[当前候选](../distribution/recipes/artboard-audit/v02-r1.json)锁定源码提交 `9a87acb`，仅供本地回归。真机、人工和授权核对尚未完成。原[历史候选](../distribution/recipes/artboard-audit/v01-r1.json)未通过真机验收。V01 的毫米和厘米读数存在数量级错误，禁止用于生产对单。
 
-[冻结配方](../distribution/recipes/artboard-audit/v01-r1.json)锁定来源提交 `8986c98`。独立构建只生成本地预览，未获对外分发许可。请在本仓根目录使用 Python 3.10 或更新版本。
+从仓库根目录使用 Python 3.10 或更新版本。`build` 和 `verify` 使用当前候选，`version-check` 比对全部登记版本。`rebuild` 按版本分别还原，保留独立的 ZIP、校验文件和报告。
 
 ```sh
 python -IB scripts/common/distribution/build.py build artboard-audit
 python -IB scripts/common/distribution/build.py verify artboard-audit
+python -IB scripts/common/distribution/build.py version-check artboard-audit
 python -IB scripts/common/distribution/build.py rebuild artboard-audit v01-r1 --save
+python -IB scripts/common/distribution/build.py rebuild artboard-audit v02-r1 --save
 ```
 
-比较 `work/distribution/packages/` 下的 ZIP 和 `work/distribution/rebuilds/artboard-audit/v01-r1/` 下的复建副本。该版本 ZIP 的 SHA-256 为 `cff6bb5dc7f0f0111264c1cb709ce431e18bdfffdbc8fc6cb90825d1e5e92e5d`。
+对照 `work/distribution/packages/` 和 `work/distribution/rebuilds/artboard-audit/<版本>/` 中的文件。ZIP 的 SHA-256 应与下表一致。
 
-先用副本完成三画板练习。脚本不自动改名或保存，报告须手动复制。 [专项验收步骤](../distribution/test-plans/components/artboard-audit.json)供历史核对。
+| 版本 | SHA-256 |
+| --- | --- |
+| v02-r1 | `4778e758a13e2e5839e78fe360089bd41e937fe14ccde493dce5a134d7eb7399` |
+| v01-r1 | `cff6bb5dc7f0f0111264c1cb709ce431e18bdfffdbc8fc6cb90825d1e5e92e5d` |
+
+请按[回归手册](../distribution/HOST_TESTING.md)核对任务身份与隔离范围。不要沿用旧验收结论或授权依据。
 
 ## 构建单项
 

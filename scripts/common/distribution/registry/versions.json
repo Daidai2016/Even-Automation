@@ -84,7 +84,7 @@
       }
     },
     "artboard-audit": {
-      "candidate": "v01-r1",
+      "candidate": "v02-r1",
       "stable": null,
       "rollback": null,
       "history": {
@@ -98,6 +98,17 @@
           "recipeSHA256": "02ff075b05734b003ef871e6253c07ed498f8d927718459749eabbf9406c5175",
           "sourceCommit": "8986c9843bc7cb5f778810aebbd0cc6c748543c2",
           "templateCommit": "8986c9843bc7cb5f778810aebbd0cc6c748543c2"
+        },
+        "v02-r1": {
+          "artifacts": {
+            "Even-Automation-artboard-audit-v02-r1-preview.json": "d61fa5850409abf362a03e9f60f8ea3e09ae0a0842ed01a1ff4ccfcb2b746b34",
+            "Even-Automation-artboard-audit-v02-r1-preview.sha256": "086d457a539af28ce62da9e04f853509cd5c12c24a2f4da0dff109b4912d0726",
+            "Even-Automation-artboard-audit-v02-r1-preview.zip": "4778e758a13e2e5839e78fe360089bd41e937fe14ccde493dce5a134d7eb7399"
+          },
+          "members": {},
+          "recipeSHA256": "285d74a3f6a3b30a7337196707370860feb85792bc4531701c0151be14b95885",
+          "sourceCommit": "9a87acb58989d76c784520955944b7187a1ba4a8",
+          "templateCommit": "9a87acb58989d76c784520955944b7187a1ba4a8"
         }
       }
     }

@@ -1,0 +1,58 @@
+{
+  "buildRules": "1.4.0",
+  "changes": "单位倍率改用显式分支，长名称仅在列表缩略，完整报告仍使用 ARTBOARD-AUDIT/1。待真机回归。",
+  "conflicts": [
+    "宿主倍率缺失、显示精度及单位误用"
+  ],
+  "dependencies": [
+    "Illustrator ExtendScript 与 ScriptUI"
+  ],
+  "documentation": "scripts/illustrator/docs/artboard-audit.md",
+  "entry": "scripts/illustrator/jsx/artboard_audit_v02.jsx",
+  "example": "scripts/illustrator/examples/artboard-audit/README.md",
+  "guideSections": [
+    "运行与移除",
+    "判断规则"
+  ],
+  "hold": "",
+  "id": "artboard-audit",
+  "inputs": {
+    "scripts/illustrator/docs/artboard-audit.md": "4f10cbad2252c8780c198636892ab156860dd5a075af0f8bff139bbf7196aa39",
+    "scripts/illustrator/examples/artboard-audit/README.md": "54a7a1d57ecd46aa184b511ba4dfad819e319304a24a9723aa503b5d11050e35",
+    "scripts/illustrator/jsx/artboard_audit_v02.jsx": "6db5de11c239bdb9c43e91ec5c32683b28974b005936e942f94ce50136779c61"
+  },
+  "licenseFiles": [],
+  "licenseStatus": "pending",
+  "name": "画板信息检查",
+  "notice": "本仓独立编写的画板检查脚本、说明和合成练习。Illustrator、字体及业务文档不随包提供。公开署名、权利归属与再分发范围待核，请勿转发。",
+  "optionalDependencies": [],
+  "packageFormat": 2,
+  "permissions": [
+    "只读当前文档名称、画板顺序、名称、矩形、活动编号和画布倍率"
+  ],
+  "profile": "illustrator",
+  "publish": false,
+  "requiredDependencies": [
+    "Illustrator ExtendScript 与 ScriptUI"
+  ],
+  "revision": 1,
+  "riskLevel": "medium",
+  "runtime": [
+    "Illustrator ExtendScript 与 ScriptUI"
+  ],
+  "sharedDependencies": [],
+  "sideEffects": [
+    "仅显示对话框与可复制文本"
+  ],
+  "sourceCommit": "9a87acb58989d76c784520955944b7187a1ba4a8",
+  "sourceVersion": "02",
+  "status": "preview",
+  "type": "jsx",
+  "verification": {
+    "host": "pending",
+    "review": "pending",
+    "simulation": "pending",
+    "structure": "pending"
+  },
+  "version": "02"
+}
