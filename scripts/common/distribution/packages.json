@@ -210,7 +210,7 @@
       "id": "artboard-audit",
       "name": "画板信息检查",
       "version": "03",
-      "revision": 1,
+      "revision": 2,
       "entry": "scripts/illustrator/jsx/artboard_audit_v03.jsx",
       "runtime": [
         "Illustrator ExtendScript 与 ScriptUI"
@@ -221,7 +221,10 @@
       "dependencies": [
         "Illustrator ExtendScript 与 ScriptUI"
       ],
-      "licenseFiles": [],
+      "licenseFiles": [
+        "LICENSE.txt",
+        "NOTICE.txt"
+      ],
       "riskLevel": "medium",
       "sideEffects": [
         "仅显示对话框与可复制文本"
@@ -230,8 +233,8 @@
         "宿主倍率缺失、显示精度及单位误用"
       ],
       "sharedDependencies": [],
-      "packageFormat": 2,
-      "licenseStatus": "pending",
+      "packageFormat": 3,
+      "licenseStatus": "restricted",
       "publish": false,
       "type": "jsx",
       "profile": "illustrator",
@@ -242,7 +245,7 @@
       ],
       "sourceCommit": "b66f05b1dc24cb453ef8533939780657162b19df",
       "sourceVersion": "03",
-      "buildRules": "1.4.0",
+      "buildRules": "1.9.0",
       "inputs": {
         "scripts/illustrator/jsx/artboard_audit_v03.jsx": "173724f8ef3d3ce66884758c77c3bfeed3381f9f37c22f876ed0d07c83b8061b",
         "scripts/illustrator/docs/artboard-audit.md": "bf1ef0611663c4ccf4b65848b99073703955ddd97513cbdf407e4f164e5bb3e9",
@@ -258,11 +261,23 @@
         "structure": "pending",
         "simulation": "pending"
       },
-      "status": "preview",
+      "status": "release-candidate",
       "hold": "",
-      "notice": "本仓独立编写的画板检查脚本、说明和合成练习。Illustrator、字体及业务文档不随包提供。公开署名、权利归属与再分发范围待核，请勿转发。",
-      "changes": "长名预览保留首尾，区分全文档重名和文件名风险。完善比例待定、目标重填与手动复制提示。六列报告不变，待真机回归。",
-      "example": "scripts/illustrator/examples/artboard-audit/README.md"
+      "notice": "Even · 画板信息检查。个人创作，AI 辅助。仅个人非商业使用，商用另授权。团队使用和转发须另获许可。适用范围以本包条款及原仓库有效发布清单为准。",
+      "changes": "v03-r2 采用格式 3。仅调整交付声明和包装，V03 JSX 与 r1 逐字节相同。AI-16 自然缺倍率分支保留待测。仅以正式发布清单判断是否已获准发放。",
+      "example": "scripts/illustrator/examples/artboard-audit/README.md",
+      "releaseDocuments": "recipe-sha256",
+      "release": {
+        "policy": "original-restricted",
+        "model": "personal-noncommercial",
+        "termsVersion": "1.0.0",
+        "contractSHA256": "59211c3a678be1b35611e1fe0eee98b12072244626e056992a32512e5b4bc8de",
+        "author": "Even",
+        "attribution": "Even · 画板信息检查",
+        "validUntil": "perpetual",
+        "termsSHA256": "813f96595d96687fe571fa796951a9a0b04e163a5c2def549584909a44bc5229",
+        "noticeSHA256": "ba31453adf031cb80a1e8de5278749d1178950ce9847d64221531de365255288"
+      }
     }
   ],
   "bundles": [

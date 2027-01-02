@@ -10,7 +10,7 @@
 
 ## Illustrator
 
-只运行脚本时，从源码页面保存原始 JSX 即可。需要离线说明和练习样例时，可在完整仓库中构建候选 ZIP。画板检查 V03 已登记，待真机回归。V02、V01 仅供追溯，尚未发布预构建 ZIP。
+只运行脚本时，从源码页面保存原始 JSX 即可。需要离线说明和练习样例时，可在完整仓库中构建候选 ZIP。画板检查 V03 r2 已登记，待真机回归。V02、V01 仅供追溯，尚未发布预构建 ZIP。
 
 | 使用说明 | 查看源码 | 取得源码快照中的原文件 | 本地构建 ID |
 | --- | --- | --- | --- |
@@ -18,9 +18,9 @@
 | [画板批量重命名 V06](../../illustrator/docs/artboard-rename.md) | [JSX](../../illustrator/jsx/artboard_rename_v06.jsx) | [V06 原文件](https://github.com/Daidai2016/Even-Automation/raw/919da86955d22a1aa2fcbc3f269f31542a728930/scripts/illustrator/jsx/artboard_rename_v06.jsx) | `artboard-rename` |
 | [选中西文字符 V03](../../illustrator/docs/western-text-format.md) | [JSX](../../illustrator/jsx/western_text_format_v03.jsx) | [V03 原文件](https://github.com/Daidai2016/Even-Automation/raw/919da86955d22a1aa2fcbc3f269f31542a728930/scripts/illustrator/jsx/western_text_format_v03.jsx) | `western-text-format` |
 
-## 画板信息检查 V03 · v03-r1
+## 画板信息检查 V03 · v03-r2
 
-[当前候选](../distribution/recipes/artboard-audit/v03-r1.json)锁定源码提交 `b66f05b`，仅供本地回归，真机、人工审核和授权均待核。“未登记”是源码冻结时的开发记录。当前登记以这里的配方和版本表为准。
+[当前候选 v03-r2](../distribution/recipes/artboard-audit/v03-r2.json)锁定源码提交 `b66f05b`，使用格式 3 和独立的[限制性条款与审批流程](../distribution/RELEASE.md)。与 r1 使用同一份 JSX，重新验收完整交付包。AI-16 自然缺倍率分支保持待测。仅供内部验收。正式授权、人工审核和对外发布均未完成。 [历史候选 v03-r1](../distribution/recipes/artboard-audit/v03-r1.json)仍可按原规则复建。源文件中的开发状态描述其冻结时间，当前候选以版本表和本页摘要为准。
 
 [v02-r1](../distribution/recipes/artboard-audit/v02-r1.json) 的 AI-16 缺倍率分支仍待测，V03 须重新采集证据。[v01-r1](../distribution/recipes/artboard-audit/v01-r1.json) 未通过真机验收，毫米和厘米读数存在数量级错误，禁止用于生产对单。
 
@@ -33,12 +33,14 @@ python -IB scripts/common/distribution/build.py version-check artboard-audit
 python -IB scripts/common/distribution/build.py rebuild artboard-audit v01-r1 --save
 python -IB scripts/common/distribution/build.py rebuild artboard-audit v02-r1 --save
 python -IB scripts/common/distribution/build.py rebuild artboard-audit v03-r1 --save
+python -IB scripts/common/distribution/build.py rebuild artboard-audit v03-r2 --save
 ```
 
 对照 `work/distribution/packages/` 和 `work/distribution/rebuilds/artboard-audit/<版本>/` 中的文件。ZIP 的 SHA-256 应与下表一致。
 
 | 版本 | SHA-256 |
 | --- | --- |
+| v03-r2 | `b939c7921910962a61e11834218ec420e8849fa3f9ad312e3ad85b41b48d1b78` |
 | v03-r1 | `81642742d71af2f958a78b764987b1e4eeb61261b91ae68db962e3e2f6455fd1` |
 | v02-r1 | `4778e758a13e2e5839e78fe360089bd41e937fe14ccde493dce5a134d7eb7399` |
 | v01-r1 | `cff6bb5dc7f0f0111264c1cb709ce431e18bdfffdbc8fc6cb90825d1e5e92e5d` |

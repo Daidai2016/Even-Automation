@@ -81,11 +81,14 @@
       "componentId": "artboard-audit",
       "origin": "original",
       "sourceCommit": "b66f05b1dc24cb453ef8533939780657162b19df",
-      "recipeSHA256": "5b37b51e9c0cef512feb32588023b69818ca856c23b292de100817e2ab797167",
-      "author": "待核",
-      "license": "待核",
-      "licenseFiles": [],
-      "attribution": "本仓独立编写的画板检查脚本、说明和合成练习。Illustrator、字体及业务文档不随包提供。公开署名、权利归属与再分发范围待核，请勿转发。",
+      "recipeSHA256": "eb3c4087384d3f8398e182601c8506d5d7c94e4982f6a01f8e63e322b2a49260",
+      "author": "Even",
+      "license": "个人使用条款 1.0.0 · 候选文本，正式授权待核",
+      "licenseFiles": [
+        "LICENSE.txt",
+        "NOTICE.txt"
+      ],
+      "attribution": "Even · 画板信息检查",
       "externalResources": [
         "Illustrator 宿主和用户测试文档"
       ],

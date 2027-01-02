@@ -2,7 +2,7 @@
 
 [首页](../../../README.md) · [下载与本地试用](DOWNLOAD.md) · [运行方法](INSTALL.md) · [更新记录](CHANGELOG.md) · [使用条件](THIRD_PARTY.md)
 
-[画板信息检查](../../illustrator/docs/artboard-audit.md) 已登记 [V03 候选 v03-r1](../distribution/recipes/artboard-audit/v03-r1.json)，待真机回归。[历史候选 v02-r1](../distribution/recipes/artboard-audit/v02-r1.json) 仍有 AI-16 缺倍率分支待测。[旧候选 v01-r1](../distribution/recipes/artboard-audit/v01-r1.json) 未通过真机验收。三个版本均未加入合集或对外发布。
+[画板信息检查](../../illustrator/docs/artboard-audit.md) 已登记[当前候选 v03-r2](../distribution/recipes/artboard-audit/v03-r2.json)。与 r1 使用同一份 JSX，重新验收完整交付包。AI-16 自然缺倍率分支保持待测。[历史候选 v03-r1](../distribution/recipes/artboard-audit/v03-r1.json)保留旧版交付和记录。[历史候选 v02-r1](../distribution/recipes/artboard-audit/v02-r1.json) 仍有 AI-16 缺倍率分支待测。[旧候选 v01-r1](../distribution/recipes/artboard-audit/v01-r1.json) 未通过真机验收。四个修订均未加入合集或对外发布。
 
 查看[专项验收与风险分级](../distribution/ACCEPTANCE.md)可了解每类组件需要验证的范围。合集按成员最高风险处理。
 

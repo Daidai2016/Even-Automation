@@ -33,9 +33,11 @@
     },
     "artboard-audit": {
       "retain": [
-        "THIRD_PARTY.md"
+        "THIRD_PARTY.md",
+        "LICENSE.txt",
+        "NOTICE.txt"
       ],
-      "scope": "本仓独立编写的画板检查脚本、说明和合成练习。Illustrator、字体及业务文档不随包提供。公开署名、权利归属与再分发范围待核，请勿转发。"
+      "scope": "Even · 画板信息检查。个人创作，AI 辅助。仅个人非商业使用，商用另授权。团队使用和转发须另获许可。适用范围以本包条款及原仓库有效发布清单为准。"
     }
   }
 }

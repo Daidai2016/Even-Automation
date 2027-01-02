@@ -84,7 +84,7 @@
       }
     },
     "artboard-audit": {
-      "candidate": "v03-r1",
+      "candidate": "v03-r2",
       "stable": null,
       "rollback": null,
       "history": {
@@ -120,6 +120,17 @@
           "recipeSHA256": "5b37b51e9c0cef512feb32588023b69818ca856c23b292de100817e2ab797167",
           "sourceCommit": "b66f05b1dc24cb453ef8533939780657162b19df",
           "templateCommit": "12631ae57f652829b9a283d8e229c82dd4bfd884"
+        },
+        "v03-r2": {
+          "artifacts": {
+            "Even-Automation-artboard-audit-v03-r2-release-candidate.json": "1ac5cb207b50c28152122a9dc52129afdd86b7c4512c17e0b18ea250efcc19a0",
+            "Even-Automation-artboard-audit-v03-r2-release-candidate.sha256": "5a3fe43eea3e95d8d34f82ee5f8cf1c38c9fffff27015d1a8e8dffaee70a45b0",
+            "Even-Automation-artboard-audit-v03-r2-release-candidate.zip": "b939c7921910962a61e11834218ec420e8849fa3f9ad312e3ad85b41b48d1b78"
+          },
+          "members": {},
+          "recipeSHA256": "eb3c4087384d3f8398e182601c8506d5d7c94e4982f6a01f8e63e322b2a49260",
+          "sourceCommit": "b66f05b1dc24cb453ef8533939780657162b19df",
+          "templateCommit": "b055fd6c20040db28c98ef8fee66230d37ee8430"
         }
       }
     }

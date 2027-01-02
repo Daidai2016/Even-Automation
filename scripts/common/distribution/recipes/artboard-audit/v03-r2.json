@@ -1,0 +1,73 @@
+{
+  "buildRules": "1.9.0",
+  "changes": "v03-r2 采用格式 3。仅调整交付声明和包装，V03 JSX 与 r1 逐字节相同。AI-16 自然缺倍率分支保留待测。仅以正式发布清单判断是否已获准发放。",
+  "conflicts": [
+    "宿主倍率缺失、显示精度及单位误用"
+  ],
+  "dependencies": [
+    "Illustrator ExtendScript 与 ScriptUI"
+  ],
+  "documentation": "scripts/illustrator/docs/artboard-audit.md",
+  "entry": "scripts/illustrator/jsx/artboard_audit_v03.jsx",
+  "example": "scripts/illustrator/examples/artboard-audit/README.md",
+  "guideSections": [
+    "运行与移除",
+    "判断规则"
+  ],
+  "hold": "",
+  "id": "artboard-audit",
+  "inputs": {
+    "scripts/illustrator/docs/artboard-audit.md": "bf1ef0611663c4ccf4b65848b99073703955ddd97513cbdf407e4f164e5bb3e9",
+    "scripts/illustrator/examples/artboard-audit/README.md": "359c09f499c49fce8081f31b337339d6db02105a2e930dc3a173ac383973013f",
+    "scripts/illustrator/jsx/artboard_audit_v03.jsx": "173724f8ef3d3ce66884758c77c3bfeed3381f9f37c22f876ed0d07c83b8061b"
+  },
+  "licenseFiles": [
+    "LICENSE.txt",
+    "NOTICE.txt"
+  ],
+  "licenseStatus": "restricted",
+  "name": "画板信息检查",
+  "notice": "Even · 画板信息检查。个人创作，AI 辅助。仅个人非商业使用，商用另授权。团队使用和转发须另获许可。适用范围以本包条款及原仓库有效发布清单为准。",
+  "optionalDependencies": [],
+  "packageFormat": 3,
+  "permissions": [
+    "只读当前文档名称、画板顺序、名称、矩形、活动编号和画布倍率"
+  ],
+  "profile": "illustrator",
+  "publish": false,
+  "release": {
+    "attribution": "Even · 画板信息检查",
+    "author": "Even",
+    "contractSHA256": "59211c3a678be1b35611e1fe0eee98b12072244626e056992a32512e5b4bc8de",
+    "model": "personal-noncommercial",
+    "noticeSHA256": "ba31453adf031cb80a1e8de5278749d1178950ce9847d64221531de365255288",
+    "policy": "original-restricted",
+    "termsSHA256": "813f96595d96687fe571fa796951a9a0b04e163a5c2def549584909a44bc5229",
+    "termsVersion": "1.0.0",
+    "validUntil": "perpetual"
+  },
+  "releaseDocuments": "recipe-sha256",
+  "requiredDependencies": [
+    "Illustrator ExtendScript 与 ScriptUI"
+  ],
+  "revision": 2,
+  "riskLevel": "medium",
+  "runtime": [
+    "Illustrator ExtendScript 与 ScriptUI"
+  ],
+  "sharedDependencies": [],
+  "sideEffects": [
+    "仅显示对话框与可复制文本"
+  ],
+  "sourceCommit": "b66f05b1dc24cb453ef8533939780657162b19df",
+  "sourceVersion": "03",
+  "status": "release-candidate",
+  "type": "jsx",
+  "verification": {
+    "host": "pending",
+    "review": "pending",
+    "simulation": "pending",
+    "structure": "pending"
+  },
+  "version": "03"
+}

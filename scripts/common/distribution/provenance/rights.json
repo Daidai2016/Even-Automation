@@ -85,10 +85,10 @@
     "artboard-audit": {
       "origin": "original",
       "sourceCommit": "b66f05b1dc24cb453ef8533939780657162b19df",
-      "recipeSHA256": "5b37b51e9c0cef512feb32588023b69818ca856c23b292de100817e2ab797167",
-      "scope": "画板信息检查 V03、说明和合成样例",
-      "reviewFocus": "复核原创脚本、说明、界面文本和示例的署名及许可",
-      "reviewRef": "r3",
+      "recipeSHA256": "eb3c4087384d3f8398e182601c8506d5d7c94e4982f6a01f8e63e322b2a49260",
+      "scope": "画板信息检查 v03-r2、说明、样例及格式 3 声明",
+      "reviewFocus": "分别核对作者、AI 辅助、外部材料、条款期限与发行权限。确认六项用途之前保持待核。",
+      "reviewRef": "r4",
       "uses": {
         "code": "pending",
         "commercialUse": "pending",

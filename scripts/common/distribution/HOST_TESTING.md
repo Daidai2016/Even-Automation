@@ -4,7 +4,9 @@
 
 ## 本轮回归
 
-`v03-r1` 使用第 3 版案例。核对 `verify`、`version-check` 和 `test-review`。已有匹配的空白任务时沿用其编号，首次准备才运行 `test-session`。核对来源、配方、ZIP 和案例摘要，任一不符即停止。两版历史材料只供对照，禁止沿用旧结果、环境、证据或授权。获准后才能启动宿主。
+`v03-r2` 使用第 4 版案例。核对 `verify`、`version-check` 和 `test-review`。已有匹配的空白任务时沿用其编号，首次准备才运行 `test-session`。核对来源、配方、ZIP 和案例摘要，任一不符即停止。三个历史修订的材料只供对照，禁止沿用旧结果、环境、证据或授权。获准后才能启动宿主。
+
+与 r1 使用同一份 JSX，重新验收完整交付包。AI-16 自然缺倍率分支保持待测。核对随包声明、署名及校验清单，审批前禁止转交原包。
 
 24 项均须单列。用 `node scripts/illustrator/tests/artboard-audit/test-artboard-audit.js --version 03 --probe` 生成单位探针。获准后先在真实宿主核查 mm、cm、m、非法单位依次为 1、10、1000、0。异常时停止，模拟不能代替真机。
 
