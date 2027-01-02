@@ -1,0 +1,5 @@
+fa6fb058fe4b170dcd3d9007a5f784ee0d92b2ef5b4fa110712386270d4f3d52  Even-Automation-artboard-rename-v06-r1-preview.zip
+e721b8ae0f2d75ed9fb9da7708837fb2108ef621aae174aea7b15f3491088989  Even-Automation-western-text-format-v03-r1-preview.zip
+fcb0562434ffe77cd16ffc8e8c5b47396b76bab3592362d730bef7cf89d7b14a  Even-Automation-large-format-single-v25-r1-preview.zip
+060dc6cf80172b4d82fac52d4e7a42de855eb8433d73089a5a46b865728982cc  Even-Automation-illustrator-v0.1.0-r1-preview.zip
+b939c7921910962a61e11834218ec420e8849fa3f9ad312e3ad85b41b48d1b78  Even-Automation-artboard-audit-v03-r2-release-candidate.zip

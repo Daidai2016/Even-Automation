@@ -2,11 +2,9 @@
 
 [首页](../../../README.md) · [选择脚本](CATALOG.md) · [来源与许可](THIRD_PARTY.md)
 
-本地维护者可先按[隔离试用步骤](../distribution/GOVERNANCE.md)在新目录还原已核对的文件。`trial` 不会安装、启动宿主或运行组件。
+首次使用可先读[快速上手](QUICKSTART.md)和[授权范围](../../../LICENSE)。
 
-试用本地预演包前，请在空目录按[收件端校验步骤](../distribution/REHEARSAL.md)核实独立取得的摘要和包内结构。核对版本、修订号及撤回状态后再解压，保留旧版与原始文件。
-
-从[下载页](DOWNLOAD.md)构建 V25 后先查阅包内 `SAFETY.md`，只打开已保存的试验副本。V33 不提供候选包，参阅[风险](../distribution/templates/batch-safety.md)、[专项验收计划](../distribution/templates/batch-expected.md)和[恢复说明](../distribution/templates/batch-recovery.md)。
+**Photoshop**　V25 请先看[单文件说明](../../photoshop/docs/large-format-single.md)，只打开已保存的试验副本。V33 暂缓试用，可查[风险](../distribution/templates/batch-safety.md)与[恢复说明](../distribution/templates/batch-recovery.md)。
 
 ## 运行前
 
@@ -29,3 +27,11 @@
 - Illustrator 对照指定范围与未选范围。画板信息检查只读，无需另存。涉及修改的脚本先检查副本的实际变化，再决定是否另存。
 - Photoshop 对照像素、PPI、物理尺寸、颜色模式、ICC、透明和报告。重新打开输出图检查。若中途取消或出错，先核对已经生成的文件和打开的文档。
 - 遇到错误，记录应用版本、系统、文件格式、脚本版本和最后成功的步骤。用最小样例复现，反馈时去掉客户名称和本机路径。
+
+## 本地预演与维护
+
+本地维护者可先按[隔离试用步骤](../distribution/GOVERNANCE.md)在新目录还原已核对的文件。`trial` 不会安装、启动宿主或运行组件。
+
+试用本地预演包前，请在空目录按[收件端校验步骤](../distribution/REHEARSAL.md)核实独立取得的摘要和包内结构。核对版本、修订号及撤回状态后再解压，保留旧版与原始文件。
+
+从[下载页](DOWNLOAD.md)构建 V25 后先查阅包内 `SAFETY.md`，只打开已保存的试验副本。V33 不提供候选包，参阅[风险](../distribution/templates/batch-safety.md)、[专项验收计划](../distribution/templates/batch-expected.md)和[恢复说明](../distribution/templates/batch-recovery.md)。

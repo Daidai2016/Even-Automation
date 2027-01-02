@@ -1,22 +1,48 @@
 # 脚本下载与本地试用
 
-[首页](../../../README.md) · [脚本目录](CATALOG.md) · [运行指南](INSTALL.md) · [构建与校验](../distribution/README.md)
+[首页](../../../README.md) · [快速上手](QUICKSTART.md) · [图解示例](PREVIEWS.md) · [兼容性](COMPATIBILITY.md) · [常见问题](FAQ.md)
+
+**[下载全部源码 ZIP](https://github.com/Daidai2016/Even-Automation/archive/refs/heads/main.zip)**　[查看脚本目录](CATALOG.md) · [详细运行说明](INSTALL.md) · [使用与授权](../../../LICENSE)
+
+此链接下载 GitHub 上 `main` 分支的源码，内容会随提交更新。需要复现特定版本时请记录提交号。当前没有已发布的独立 ZIP。下方的示意图和练习可直接阅读。
+
+## 获取单个 JSX
+
+点击「原文件」取得固定提交的源码。浏览器若直接显示代码，请另存为原文件名，检查扩展名仍为 `.jsx`。也可以从全仓 ZIP 的 `scripts/illustrator/jsx/` 或 `scripts/photoshop/jsx/` 取出同名文件。先看文件影响，获准试用时只用副本。
+
+### Illustrator
+
+| 脚本说明 | 固定版本 | 文件影响 |
+| --- | --- | --- |
+| [画板信息检查 V03](../../illustrator/docs/artboard-audit.md) | [原文件 `artboard_audit_v03.jsx`](https://github.com/Daidai2016/Even-Automation/raw/b66f05b1dc24cb453ef8533939780657162b19df/scripts/illustrator/jsx/artboard_audit_v03.jsx) | 只读，r2 仅内部验收，仍有一项待测 |
+| [画板批量重命名 V06](../../illustrator/docs/artboard-rename.md) | [原文件 `artboard_rename_v06.jsx`](https://github.com/Daidai2016/Even-Automation/raw/919da86955d22a1aa2fcbc3f269f31542a728930/scripts/illustrator/jsx/artboard_rename_v06.jsx) | 修改画板名称，不自动保存 |
+| [选中西文字符 V03](../../illustrator/docs/western-text-format.md) | [原文件 `western_text_format_v03.jsx`](https://github.com/Daidai2016/Even-Automation/raw/919da86955d22a1aa2fcbc3f269f31542a728930/scripts/illustrator/jsx/western_text_format_v03.jsx) | 改变选区，可选修改字符属性 |
+
+## Photoshop
+
+**先保存工作并关闭无关文档。** 两个脚本都会把 PPI 除以 10，像素数不变。V25 成功后关闭输入文档且不回存修改。V33 会尝试保存并关闭所有打开的文档，异常时可能无保存关闭。**请勿运行 V33。**
+
+| 脚本说明 | 固定版本 | 文件影响 |
+| --- | --- | --- |
+| [单文件大画面输出 V25](../../photoshop/docs/large-format-single.md) | [原文件 `large_format_single_file_process_v25.jsx`](https://github.com/Daidai2016/Even-Automation/raw/8d6b4734bcc7b27b66c95be40f5ff2ca17faa75f/scripts/photoshop/jsx/large_format_single_file_process_v25.jsx) | 写图和报告，可能覆盖同名输出，成功后关闭输入 |
+| [批量大画面输出 V33](../../photoshop/docs/large-format-batch.md) | [仅查看风险](../distribution/templates/batch-safety.md) | 仅静态审查，暂缓试用和打包 |
+
+V25 请先读[单文件安全说明](../../photoshop/docs/large-format-single.md)。V33 仅保留静态说明，参阅[异常恢复](../distribution/templates/batch-recovery.md)。运行 JSX 不需要 Python。
+
+## 本地构建和版本校验
+
+[候选 ZIP 校验值](SHA256SUMS.txt)只适用于按[登记版本](../distribution/registry/versions.json)构建的同名文件，不适用于 GitHub 源码 ZIP 或单个源码文件。构建成功不代表获得发布许可。
+
+<details>
+<summary>展开维护者说明、构建命令与历史版本</summary>
+
+当前候选可用完整、未经改动的源码构建。复建历史版本时，当前源码 ZIP 可能缺少旧文件，请用包含锁定提交的完整 Git 克隆。参阅[构建与校验](../distribution/README.md)。
 
 日常开发先看[维护清单](MAINTENANCE.md)。需要准备分发时，再查[开发隔离、历史复建和授权范围](../distribution/DEVELOPMENT.md)。
 
 已有完整预演目录时，请用[独立交付校验器](../distribution/GOVERNANCE.md)核对五个文件。工具和清单摘要须另从可信来源取得。
 
 如需在隔离环境核验候选，参阅[本地交付预演](../distribution/REHEARSAL.md)。`prepare` 生成带校验器与说明的本地副本。当前没有对外发布的分发包。
-
-## Illustrator
-
-只运行脚本时，从源码页面保存原始 JSX 即可。需要离线说明和练习样例时，可在完整仓库中构建候选 ZIP。画板检查 V03 r2 已登记，真机回归尚有一项待测。V02、V01 仅供追溯，尚未发布预构建 ZIP。
-
-| 使用说明 | 查看源码 | 取得源码快照中的原文件 | 本地构建 ID |
-| --- | --- | --- | --- |
-| [画板信息检查（当前文档为 V03）](../../illustrator/docs/artboard-audit.md) | [V03 候选脚本](../../illustrator/jsx/artboard_audit_v03.jsx) | [V03 原文件](https://github.com/Daidai2016/Even-Automation/raw/b66f05b1dc24cb453ef8533939780657162b19df/scripts/illustrator/jsx/artboard_audit_v03.jsx) | `artboard-audit` |
-| [画板批量重命名 V06](../../illustrator/docs/artboard-rename.md) | [JSX](../../illustrator/jsx/artboard_rename_v06.jsx) | [V06 原文件](https://github.com/Daidai2016/Even-Automation/raw/919da86955d22a1aa2fcbc3f269f31542a728930/scripts/illustrator/jsx/artboard_rename_v06.jsx) | `artboard-rename` |
-| [选中西文字符 V03](../../illustrator/docs/western-text-format.md) | [JSX](../../illustrator/jsx/western_text_format_v03.jsx) | [V03 原文件](https://github.com/Daidai2016/Even-Automation/raw/919da86955d22a1aa2fcbc3f269f31542a728930/scripts/illustrator/jsx/western_text_format_v03.jsx) | `western-text-format` |
 
 ## 画板信息检查 V03 · v03-r2
 
@@ -76,3 +102,5 @@ python -IB scripts/common/distribution/verify.py large-format-single
 在 `work/distribution/packages/` 解压对应 ZIP，先读 `SAFETY.md`，再参照 `EXAMPLE.md` 和 `EXPECTED_RESULTS.md` 检查尺寸、颜色、输出及关闭行为。
 
 各候选包的真机覆盖范围不同，仍须逐项完成验收与[来源授权核对](THIRD_PARTY.md)，请勿对外转发。
+
+</details>
