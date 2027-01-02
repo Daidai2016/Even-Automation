@@ -2,7 +2,7 @@
 
 [首页](../../../README.md) · [下载与本地试用](DOWNLOAD.md) · [运行方法](INSTALL.md) · [更新记录](CHANGELOG.md) · [使用条件](THIRD_PARTY.md)
 
-[画板信息检查](../../illustrator/docs/artboard-audit.md) 已登记[当前候选 v03-r2](../distribution/recipes/artboard-audit/v03-r2.json)。与 r1 使用同一份 JSX，重新验收完整交付包。AI-16 自然缺倍率分支保持待测。[历史候选 v03-r1](../distribution/recipes/artboard-audit/v03-r1.json)保留旧版交付和记录。[历史候选 v02-r1](../distribution/recipes/artboard-audit/v02-r1.json) 仍有 AI-16 缺倍率分支待测。[旧候选 v01-r1](../distribution/recipes/artboard-audit/v01-r1.json) 未通过真机验收。四个修订均未加入合集或对外发布。
+[画板信息检查](../../illustrator/docs/artboard-audit.md) 已登记[当前候选 v03-r2](../distribution/recipes/artboard-audit/v03-r2.json)。24 项中 23 项通过，AI-16 自然缺倍率分支待测。详见[维护清单](MAINTENANCE.md)。[历史候选 v03-r1](../distribution/recipes/artboard-audit/v03-r1.json)保留旧版交付和记录。[历史候选 v02-r1](../distribution/recipes/artboard-audit/v02-r1.json) 仍有 AI-16 缺倍率分支待测。[旧候选 v01-r1](../distribution/recipes/artboard-audit/v01-r1.json) 未通过真机验收。四个修订均未加入合集或对外发布。
 
 查看[专项验收与风险分级](../distribution/ACCEPTANCE.md)可了解每类组件需要验证的范围。合集按成员最高风险处理。
 
@@ -26,5 +26,5 @@
 
 - V03 使用说明中的开发状态记录于登记前。AI-16 缺倍率分支保留待测。V01 有单位换算问题，请勿用于生产对单。需要改名时再单独评估 V06。
 - 只要改画板面板里的名字，选 V06。只要改混排文字，选 V03。
-- 先核一张图的尺寸和报告，选 V25。两张以上同一制作比例的文件，先用 V33 做[小批量试验](../../photoshop/examples/large-format-batch/README.md)。
+- 先核一张图的尺寸和报告，选 V25。批量版 V33 暂缓试用，可阅读[样例与预期结果](../../photoshop/examples/large-format-batch/README.md)。
 - 如果需要增加像素、修复清晰度或交付可编辑的分层 TIFF，两个大画面输出脚本都不适合直接完成该任务。

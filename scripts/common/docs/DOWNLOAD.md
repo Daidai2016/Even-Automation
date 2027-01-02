@@ -2,7 +2,7 @@
 
 [首页](../../../README.md) · [脚本目录](CATALOG.md) · [运行指南](INSTALL.md) · [构建与校验](../distribution/README.md)
 
-维护者可查[开发隔离、历史复建和授权范围](../distribution/DEVELOPMENT.md)。
+日常开发先看[维护清单](MAINTENANCE.md)。需要准备分发时，再查[开发隔离、历史复建和授权范围](../distribution/DEVELOPMENT.md)。
 
 已有完整预演目录时，请用[独立交付校验器](../distribution/GOVERNANCE.md)核对五个文件。工具和清单摘要须另从可信来源取得。
 
@@ -10,7 +10,7 @@
 
 ## Illustrator
 
-只运行脚本时，从源码页面保存原始 JSX 即可。需要离线说明和练习样例时，可在完整仓库中构建候选 ZIP。画板检查 V03 r2 已登记，待真机回归。V02、V01 仅供追溯，尚未发布预构建 ZIP。
+只运行脚本时，从源码页面保存原始 JSX 即可。需要离线说明和练习样例时，可在完整仓库中构建候选 ZIP。画板检查 V03 r2 已登记，真机回归尚有一项待测。V02、V01 仅供追溯，尚未发布预构建 ZIP。
 
 | 使用说明 | 查看源码 | 取得源码快照中的原文件 | 本地构建 ID |
 | --- | --- | --- | --- |
@@ -20,9 +20,9 @@
 
 ## 画板信息检查 V03 · v03-r2
 
-[当前候选 v03-r2](../distribution/recipes/artboard-audit/v03-r2.json)锁定源码提交 `b66f05b`，使用格式 3 和独立的[限制性条款与审批流程](../distribution/RELEASE.md)。与 r1 使用同一份 JSX，重新验收完整交付包。AI-16 自然缺倍率分支保持待测。仅供内部验收。正式授权、人工审核和对外发布均未完成。 [历史候选 v03-r1](../distribution/recipes/artboard-audit/v03-r1.json)仍可按原规则复建。源文件中的开发状态描述其冻结时间，当前候选以版本表和本页摘要为准。
+[当前候选 v03-r2](../distribution/recipes/artboard-audit/v03-r2.json)锁定源码提交 `b66f05b`，使用格式 3 和独立的[限制性条款与审批流程](../distribution/RELEASE.md)。与 r1 使用同一份 JSX。24 项真机回归中 23 项通过，AI-16 已核对倍率 10，自然缺倍率分支待测，宿主验收仍未完成。见[验证范围](MAINTENANCE.md)。仅供内部验收。正式授权、人工审核和对外发布均未完成。 [历史候选 v03-r1](../distribution/recipes/artboard-audit/v03-r1.json)仍可按原规则复建。源文件中的开发状态描述其冻结时间，当前候选以版本表和本页摘要为准。
 
-[v02-r1](../distribution/recipes/artboard-audit/v02-r1.json) 的 AI-16 缺倍率分支仍待测，V03 须重新采集证据。[v01-r1](../distribution/recipes/artboard-audit/v01-r1.json) 未通过真机验收，毫米和厘米读数存在数量级错误，禁止用于生产对单。
+[v02-r1](../distribution/recipes/artboard-audit/v02-r1.json) 的 AI-16 缺倍率分支仍待测，各版证据独立。[v01-r1](../distribution/recipes/artboard-audit/v01-r1.json) 未通过真机验收，毫米和厘米读数存在数量级错误，禁止用于生产对单。
 
 从仓库根目录使用 Python 3.10 或更新版本。`build` 和 `verify` 使用当前候选，`version-check` 比对全部登记版本。`rebuild` 按版本分别还原，保留独立的 ZIP、校验文件和报告。
 
@@ -75,4 +75,4 @@ python -IB scripts/common/distribution/verify.py large-format-single
 
 在 `work/distribution/packages/` 解压对应 ZIP，先读 `SAFETY.md`，再参照 `EXAMPLE.md` 和 `EXPECTED_RESULTS.md` 检查尺寸、颜色、输出及关闭行为。
 
-所有候选包均待真机复测与[来源授权核对](THIRD_PARTY.md)，请勿对外转发。
+各候选包的真机覆盖范围不同，仍须逐项完成验收与[来源授权核对](THIRD_PARTY.md)，请勿对外转发。
