@@ -2,10 +2,15 @@
 
 [首页](../../../README.md) · [脚本目录](CATALOG.md)
 
+## 未发布 · 画板信息检查 V03 v03-r1
+
+- [单独构建与历史复建](DOWNLOAD.md)锁定 `b66f05b`，保留两版旧配方和各自的三项产物摘要。稳定与回退指针仍为空。
+- [第 3 版回归案例](../distribution/HOST_TESTING.md)覆盖24 项，AI-16 缺倍率分支待测。旧记录不沿用，六项用途均待核，未发布。
+
 ## 未发布 · V03 画板检查开发记录
 
 - [运行说明](../../illustrator/docs/artboard-audit.md)区分开发版、实测环境和仅探测版本。新增首尾名称预览和单位、比例、对单、复制提示，继续使用 ARTBOARD-AUDIT/1。
-- [合成练习](../../illustrator/examples/artboard-audit/README.md)增加滚动列表、范围过滤与重填条件。V03 未登记，真机待验证。V02 的缺倍率测试仍待完成。
+- [合成练习](../../illustrator/examples/artboard-audit/README.md)增加滚动列表、范围过滤与重填条件。开发时尚未登记 V03。V02 的缺倍率测试仍待完成。
 
 ## 未发布 · 画板信息检查 V02 v02-r1
 

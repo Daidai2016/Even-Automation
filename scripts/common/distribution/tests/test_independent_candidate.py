@@ -21,34 +21,46 @@ class IndependentCandidate(LocalCase):
 
     def test_regression_candidate_and_original_are_separate(self):
         key = self.key_id
-        current = "v02-r1"
+        current = "v03-r1"
+        previous = "v02-r1"
         row = versions.current(self.entries, key)
         self.assertEqual(row["candidate"], current)
         self.assertIsNone(row["stable"])
         self.assertIsNone(row["rollback"])
-        self.assertEqual(set(row["history"]), {self.ref, current})
+        self.assertEqual(set(row["history"]), {self.ref, previous, current})
+        prior_name, prior_zip, _ = versions.rebuild(key, previous)
+        self.assertEqual(kit.sha(prior_zip), "4778e758a13e2e5839e78fe360089bd41e937fe14ccde493dce5a134d7eb7399")
+        self.assertEqual(verify_delivery.inspect(prior_zip, prior_name)["sourceCommit"],
+                         "9a87acb58989d76c784520955944b7187a1ba4a8")
+        self.assertEqual(len({pin["recipeSHA256"] for pin in row["history"].values()}), 3)
         name, payload, files = versions.rebuild(key, current)
-        self.assertEqual(kit.sha(payload), "4778e758a13e2e5839e78fe360089bd41e937fe14ccde493dce5a134d7eb7399")
+        self.assertEqual(kit.sha(payload), "81642742d71af2f958a78b764987b1e4eeb61261b91ae68db962e3e2f6455fd1")
         meta = verify_delivery.inspect(payload, name)
-        self.assertEqual(meta["sourceCommit"], "9a87acb58989d76c784520955944b7187a1ba4a8")
-        self.assertEqual(meta["entry"], "artboard_audit_v02.jsx")
+        self.assertEqual(meta["sourceCommit"], "b66f05b1dc24cb453ef8533939780657162b19df")
+        self.assertEqual(meta["entry"], "artboard_audit_v03.jsx")
         self.assertEqual(meta["licenseStatus"], "pending")
         self.assertFalse(meta["publish"])
         self.assertEqual(meta["recipeSHA256"], row["history"][current]["recipeSHA256"])
         self.assertNotEqual(meta["recipeSHA256"], row["history"][self.ref]["recipeSHA256"])
-        self.assertIn("V02 回归对照表", files["EXAMPLE.md"].decode())
+        self.assertIn("V03 回归对照表", files["EXAMPLE.md"].decode())
         self.assertNotIn("artboard_audit_v01.jsx", files)
+        self.assertNotIn("artboard_audit_v02.jsx", files)
+        self.assertIn("目视检查练习", files["EXAMPLE.md"].decode())
+        self.assertIn("对单时请另附订单和容差", files[meta["entry"]].decode())
         self.assertIn("function unitFactor(unit)", files[meta["entry"]].decode())
         self.assertEqual(kit.sha(versions.rebuild(key, self.ref)[1]), self.sha256)
 
     def test_regression_cases_and_rights_are_bound_to_new_input(self):
         key = self.key_id
         cases = host_review.cases(self.entries, standards.plan(self.entries, key))
-        self.assertEqual(cases["version"], 2)
+        self.assertEqual(cases["version"], 3)
         self.assertEqual((len(cases["cases"]), len(host_review.runs(cases))), (24, 24))
+        self.assertIn("待测", cases["cases"][15]["expected"])
         self.assertIn("16000×4000", cases["cases"][15]["expected"])
         review = standards.registry("provenance/rights")[key]
-        self.assertEqual(review["reviewRef"], "r2")
+        self.assertEqual(review["reviewRef"], "r3")
+        self.assertEqual(len(review["uses"]), 6)
+        self.assertEqual(review["sourceCommit"], self.entries[key]["sourceCommit"])
         self.assertEqual(set(review["uses"].values()), {"pending"})
         self.assertEqual(review["recipeSHA256"], kit.sha(kit.encode(self.entries[key])))
 

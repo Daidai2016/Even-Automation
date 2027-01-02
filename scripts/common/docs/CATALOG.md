@@ -2,7 +2,7 @@
 
 [首页](../../../README.md) · [下载与本地试用](DOWNLOAD.md) · [运行方法](INSTALL.md) · [更新记录](CHANGELOG.md) · [使用条件](THIRD_PARTY.md)
 
-[画板信息检查](../../illustrator/docs/artboard-audit.md) 的当前说明适用于 V03 开发版。[已登记候选 v02-r1](../distribution/recipes/artboard-audit/v02-r1.json) 仍有 AI-16 缺倍率分支待测。[旧候选 v01-r1](../distribution/recipes/artboard-audit/v01-r1.json) 未通过真机验收。两个版本均未加入合集或对外发布。
+[画板信息检查](../../illustrator/docs/artboard-audit.md) 已登记 [V03 候选 v03-r1](../distribution/recipes/artboard-audit/v03-r1.json)，待真机回归。[历史候选 v02-r1](../distribution/recipes/artboard-audit/v02-r1.json) 仍有 AI-16 缺倍率分支待测。[旧候选 v01-r1](../distribution/recipes/artboard-audit/v01-r1.json) 未通过真机验收。三个版本均未加入合集或对外发布。
 
 查看[专项验收与风险分级](../distribution/ACCEPTANCE.md)可了解每类组件需要验证的范围。合集按成员最高风险处理。
 
@@ -12,7 +12,7 @@
 
 | 工具 ID 与说明 | 目标环境 | 单文件源码 | 写入范围 |
 | --- | --- | --- | --- |
-| [artboard-audit](../../illustrator/docs/artboard-audit.md) | Illustrator，最低版本待验证 | [V02 JSX](../../illustrator/jsx/artboard_audit_v02.jsx) | 只读画板数据，报告手动复制 |
+| [artboard-audit](../../illustrator/docs/artboard-audit.md) | Illustrator，最低版本待验证 | [V03 JSX](../../illustrator/jsx/artboard_audit_v03.jsx) | 只读画板数据，报告手动复制 |
 | [artboard-rename](../../illustrator/docs/artboard-rename.md) | Illustrator 2024 及以上，脚本检查主版本 | [V06 JSX](../../illustrator/jsx/artboard_rename_v06.jsx) | 当前文档的画板名称，不自动保存 |
 | [western-text-format](../../illustrator/docs/western-text-format.md) | Illustrator，未标最低版本 | [V03 JSX](../../illustrator/jsx/western_text_format_v03.jsx) | 选区，可选修改字符属性 |
 | [large-format-single](../../photoshop/docs/large-format-single.md) | Photoshop，未标最低版本 | [V25 JSX](../../photoshop/jsx/large_format_single_file_process_v25.jsx) | 源文件旁输出图像与报告，同名需确认覆盖 |
@@ -24,7 +24,7 @@
 
 ## 怎么选
 
-- [V03 开发源码](../../illustrator/jsx/artboard_audit_v03.jsx) 尚未登记或真机验证。表格保留登记版本 V02 的单文件入口。V01 有单位换算问题，请勿用于生产对单。需要改名时再单独评估 V06。
+- V03 使用说明中的开发状态记录于登记前。AI-16 缺倍率分支保留待测。V01 有单位换算问题，请勿用于生产对单。需要改名时再单独评估 V06。
 - 只要改画板面板里的名字，选 V06。只要改混排文字，选 V03。
 - 先核一张图的尺寸和报告，选 V25。两张以上同一制作比例的文件，先用 V33 做[小批量试验](../../photoshop/examples/large-format-batch/README.md)。
 - 如果需要增加像素、修复清晰度或交付可编辑的分层 TIFF，两个大画面输出脚本都不适合直接完成该任务。

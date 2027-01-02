@@ -84,11 +84,11 @@
     },
     "artboard-audit": {
       "origin": "original",
-      "sourceCommit": "9a87acb58989d76c784520955944b7187a1ba4a8",
-      "recipeSHA256": "285d74a3f6a3b30a7337196707370860feb85792bc4531701c0151be14b95885",
-      "scope": "画板信息检查 V02、说明和合成样例",
+      "sourceCommit": "b66f05b1dc24cb453ef8533939780657162b19df",
+      "recipeSHA256": "5b37b51e9c0cef512feb32588023b69818ca856c23b292de100817e2ab797167",
+      "scope": "画板信息检查 V03、说明和合成样例",
       "reviewFocus": "复核原创脚本、说明、界面文本和示例的署名及许可",
-      "reviewRef": "r2",
+      "reviewRef": "r3",
       "uses": {
         "code": "pending",
         "commercialUse": "pending",
